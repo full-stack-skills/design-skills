@@ -35,3 +35,9 @@
 **Failure:** Clicking one navigation level automatically changes another because it “seems logical”.
 
 **Fix:** Record synchronization explicitly or mark it `needs-decision`.
+
+## 中文复核示例
+
+- 容易误判的做法是把页面筛选项复制到全局菜单。
+- 保留全局、工作区和页内三种导航范围，按路由确定当前高亮。
+- 从分享链接打开详情，再验证系统返回、页面返回和直达首页。缺少输入时标记待复核，不用相邻页面的结果代替。

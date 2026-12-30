@@ -35,3 +35,9 @@
 **Failure:** Successful generation is reported as final approval.
 
 **Fix:** Keep candidate, preferred, approved visual master, and approved product contract as separate maturity states.
+
+## 中文复核示例
+
+- 容易误判的做法是把保持一致理解成冻结所有文字和数据。
+- 保持已批准的导航结构和组件标识，允许当前选中项与实时内容随页面变化。
+- 切换两个页面，分别核对共用区域、页面特有内容和返回时的选中状态。缺少输入时标记待复核，不用相邻页面的结果代替。
