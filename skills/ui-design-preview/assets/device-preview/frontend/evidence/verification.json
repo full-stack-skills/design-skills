@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "scene_theme_pairs": 56,
+  "devices": [
+    "393x852",
+    "768x1024"
+  ],
+  "checks": [
+    "real-library-components",
+    "no-horizontal-overflow",
+    "text-and-multiline-sync",
+    "shared-save",
+    "toggle-sync",
+    "independent-rejoin",
+    "required-validation",
+    "manual-model",
+    "fetch-model-fixtures",
+    "link-import",
+    "zip-preview",
+    "task-create",
+    "drawer-parity",
+    "chat-demo"
+  ],
+  "page_errors": [],
+  "missing_resources": []
+}

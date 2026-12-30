@@ -16,7 +16,7 @@ from pathlib import Path
 
 from detect_frontend_stack import metadata, read
 from native_review import evidence
-from review_cycle import capture, changes, check_inputs, expand, representatives, stage
+from review_cycle import guide_roots, capture, changes, check_inputs, expand, representatives, stage
 from review_transfer import load, require, transfer, write
 from verify_shots import compare, verify
 
@@ -398,7 +398,7 @@ def observed_login(views):
     return routes.pop()
 
 
-def shoot(app, plan, folder, sizes=SIZES, task=None, *, calibration_first=False):
+def shoot(app, plan, folder, sizes=SIZES, task=None, *, calibration_first=False, skills_roots=()):
     with preview(app, plan["engine"], folder) as origin:
         opts = argparse.Namespace(
             app=app,
@@ -406,7 +406,7 @@ def shoot(app, plan, folder, sizes=SIZES, task=None, *, calibration_first=False)
             entry=plan["entry"],
             ready="body :is(h1,main,button,[role=main],article,nav,form,.login-page,.dashboard,h5):visible",
             sizes=sizes,
-            skills_root=Path.home() / ".agents/skills",
+            skills_root=guide_roots(skills_roots),
             items=None,
             resize_check=None,
             gutter=None,
@@ -463,6 +463,7 @@ def shoot(app, plan, folder, sizes=SIZES, task=None, *, calibration_first=False)
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--skills-root", type=Path, action="append", default=[])
     p.add_argument("route", nargs="?", default="/")
     p.add_argument("--focus", help="页面下方的目标区域选择器")
     p.add_argument("--sizes", default=SIZES)
@@ -499,7 +500,7 @@ def main():
         compare(args.recheck / "review/originals", shots)
         require(shots["screenshots"] == base["originals"], "基线材料变化")
     _, brief = shoot(
-        app, plan, folder, previous["sizes"] if previous else args.sizes, args.codex_review
+        app, plan, folder, previous["sizes"] if previous else args.sizes, args.codex_review, skills_roots=args.skills_root
     )
     if args.repair_css:
         from style_change import generate
@@ -511,7 +512,7 @@ def main():
         target = folder / "after"
         target.mkdir(mode=0o700)
         print("已按请求应用 CSS 修改，原始差异见", folder / "change.patch", flush=True)
-        _, brief = shoot(app, plan, target, args.sizes, args.codex_review)
+        _, brief = shoot(app, plan, target, args.sizes, args.codex_review, skills_roots=args.skills_root)
     if args.repair_css or previous:
         delta = changes(base, brief)
         write(

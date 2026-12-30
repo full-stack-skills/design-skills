@@ -6,6 +6,8 @@ license: Apache-2.0
 
 # UI Design Preview
 
+随包 React 示例可用 Python Playwright 运行 `assets/device-preview/frontend/verify_antd.py --channel chrome`。默认将验收结果写入独立临时目录，可用 `--output` 指定包外目录。
+
 独立的交互预览与多设备对照技能。页面制作、视觉批准和真实业务验收分别记录。不要把桌面截图缩小后冒充移动布局。
 
 ## When to use

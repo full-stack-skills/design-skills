@@ -1,0 +1,2450 @@
+{
+  "passed": true,
+  "cases": 406,
+  "checks": [
+    "open-editor",
+    "input",
+    "peer-input",
+    "save",
+    "toggle",
+    "peer-toggle"
+  ],
+  "results": [
+    [
+      "light",
+      "agents",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "agents",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "agents",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "skills",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "skills",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "plugins",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "plugins",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "mcp",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "mcp",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "memory",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "memory",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "commands",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "commands",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "light",
+      "hooks",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "light",
+      "hooks",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "agents",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "agents",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "skills",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "skills",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "plugins",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "mcp",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "memory",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "memory",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "commands",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "commands",
+      "Nest Hub Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "iPhone SE",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "iPhone SE",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "iPhone 16",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "iPhone 16",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "iPhone 16 Pro Max",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "iPhone 16 Pro Max",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Pixel 9",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Pixel 9",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Pixel 9 Pro",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Pixel 9 Pro",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Pixel 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Pixel 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Samsung Galaxy A55",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Samsung Galaxy A55",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Galaxy Z Fold 6（折叠）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Galaxy Z Fold 6（折叠）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "iPad Mini",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "iPad Mini",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "iPad Pro 13",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "iPad Pro 13",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Surface Pro 10",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Surface Pro 10",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Pixel 9 Pro Fold（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Pixel 9 Pro Fold（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Galaxy Z Fold 6（展开）",
+      "portrait"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Galaxy Z Fold 6（展开）",
+      "landscape"
+    ],
+    [
+      "dark",
+      "hooks",
+      "Nest Hub Max",
+      "portrait"
+    ]
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "passed": true,
+  "cases": 116,
+  "results": [
+    [
+      "iPhone SE",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "iPhone SE",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "iPhone SE",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "iPhone SE",
+      "portrait",
+      "chat"
+    ],
+    [
+      "iPhone SE",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "iPhone SE",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "iPhone SE",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "iPhone SE",
+      "landscape",
+      "chat"
+    ],
+    [
+      "iPhone 16",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "iPhone 16",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "iPhone 16",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "iPhone 16",
+      "portrait",
+      "chat"
+    ],
+    [
+      "iPhone 16",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "iPhone 16",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "iPhone 16",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "iPhone 16",
+      "landscape",
+      "chat"
+    ],
+    [
+      "iPhone 16 Pro Max",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "iPhone 16 Pro Max",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "iPhone 16 Pro Max",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "iPhone 16 Pro Max",
+      "portrait",
+      "chat"
+    ],
+    [
+      "iPhone 16 Pro Max",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "iPhone 16 Pro Max",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "iPhone 16 Pro Max",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "iPhone 16 Pro Max",
+      "landscape",
+      "chat"
+    ],
+    [
+      "Pixel 9",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "Pixel 9",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "Pixel 9",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "Pixel 9",
+      "portrait",
+      "chat"
+    ],
+    [
+      "Pixel 9",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "Pixel 9",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "Pixel 9",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "Pixel 9",
+      "landscape",
+      "chat"
+    ],
+    [
+      "Pixel 9 Pro",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "Pixel 9 Pro",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "Pixel 9 Pro",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "Pixel 9 Pro",
+      "portrait",
+      "chat"
+    ],
+    [
+      "Pixel 9 Pro",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "Pixel 9 Pro",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "Pixel 9 Pro",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "Pixel 9 Pro",
+      "landscape",
+      "chat"
+    ],
+    [
+      "Pixel 10",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "Pixel 10",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "Pixel 10",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "Pixel 10",
+      "portrait",
+      "chat"
+    ],
+    [
+      "Pixel 10",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "Pixel 10",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "Pixel 10",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "Pixel 10",
+      "landscape",
+      "chat"
+    ],
+    [
+      "Samsung Galaxy A55",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "Samsung Galaxy A55",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "Samsung Galaxy A55",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "Samsung Galaxy A55",
+      "portrait",
+      "chat"
+    ],
+    [
+      "Samsung Galaxy A55",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "Samsung Galaxy A55",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "Samsung Galaxy A55",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "Samsung Galaxy A55",
+      "landscape",
+      "chat"
+    ],
+    [
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "Pixel 9 Pro Fold（折叠）",
+      "portrait",
+      "chat"
+    ],
+    [
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "Pixel 9 Pro Fold（折叠）",
+      "landscape",
+      "chat"
+    ],
+    [
+      "Galaxy Z Fold 6（折叠）",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "Galaxy Z Fold 6（折叠）",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "Galaxy Z Fold 6（折叠）",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "Galaxy Z Fold 6（折叠）",
+      "portrait",
+      "chat"
+    ],
+    [
+      "Galaxy Z Fold 6（折叠）",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "Galaxy Z Fold 6（折叠）",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "Galaxy Z Fold 6（折叠）",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "Galaxy Z Fold 6（折叠）",
+      "landscape",
+      "chat"
+    ],
+    [
+      "iPad Mini",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "iPad Mini",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "iPad Mini",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "iPad Mini",
+      "portrait",
+      "chat"
+    ],
+    [
+      "iPad Mini",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "iPad Mini",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "iPad Mini",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "iPad Mini",
+      "landscape",
+      "chat"
+    ],
+    [
+      "iPad Pro 13",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "iPad Pro 13",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "iPad Pro 13",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "iPad Pro 13",
+      "portrait",
+      "chat"
+    ],
+    [
+      "iPad Pro 13",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "iPad Pro 13",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "iPad Pro 13",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "iPad Pro 13",
+      "landscape",
+      "chat"
+    ],
+    [
+      "Surface Pro 10",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "Surface Pro 10",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "Surface Pro 10",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "Surface Pro 10",
+      "portrait",
+      "chat"
+    ],
+    [
+      "Surface Pro 10",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "Surface Pro 10",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "Surface Pro 10",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "Surface Pro 10",
+      "landscape",
+      "chat"
+    ],
+    [
+      "Pixel 9 Pro Fold（展开）",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "Pixel 9 Pro Fold（展开）",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "Pixel 9 Pro Fold（展开）",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "Pixel 9 Pro Fold（展开）",
+      "portrait",
+      "chat"
+    ],
+    [
+      "Pixel 9 Pro Fold（展开）",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "Pixel 9 Pro Fold（展开）",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "Pixel 9 Pro Fold（展开）",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "Pixel 9 Pro Fold（展开）",
+      "landscape",
+      "chat"
+    ],
+    [
+      "Galaxy Z Fold 6（展开）",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "Galaxy Z Fold 6（展开）",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "Galaxy Z Fold 6（展开）",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "Galaxy Z Fold 6（展开）",
+      "portrait",
+      "chat"
+    ],
+    [
+      "Galaxy Z Fold 6（展开）",
+      "landscape",
+      "model-detail"
+    ],
+    [
+      "Galaxy Z Fold 6（展开）",
+      "landscape",
+      "plugins-import"
+    ],
+    [
+      "Galaxy Z Fold 6（展开）",
+      "landscape",
+      "tasks"
+    ],
+    [
+      "Galaxy Z Fold 6（展开）",
+      "landscape",
+      "chat"
+    ],
+    [
+      "Nest Hub Max",
+      "portrait",
+      "model-detail"
+    ],
+    [
+      "Nest Hub Max",
+      "portrait",
+      "plugins-import"
+    ],
+    [
+      "Nest Hub Max",
+      "portrait",
+      "tasks"
+    ],
+    [
+      "Nest Hub Max",
+      "portrait",
+      "chat"
+    ]
+  ]
+}

@@ -28,6 +28,21 @@ class Auto(unittest.TestCase):
         (p / "src/style.css").write_text("not imported")
         return p
 
+    def test_guide_roots(self):
+        from auto_page import guide_roots
+        from detect_frontend_stack import guide_in_roots
+        custom, plugin, personal, shared = [self.base / x for x in ("custom","plugin","personal","shared")]
+        for root in (custom, plugin, personal, shared):
+            (root / "react").mkdir(parents=True)
+            (root / "react/SKILL.md").write_text("---\nname: react\n---\n" + root.name)
+        roots = guide_roots([custom, custom, self.base / "missing"], plugin, [personal,shared])
+        self.assertEqual(roots, [custom, plugin, personal, shared])
+        self.assertEqual(guide_in_roots("react", roots, True)["body"], "custom")
+        (custom / "react/SKILL.md").unlink()
+        (custom / "react/SKILL.md").symlink_to(shared / "react/SKILL.md")
+        self.assertEqual(guide_in_roots("react", roots, True)["body"], "plugin")
+        self.assertEqual(guide_roots([], plugin, [personal,shared]), [plugin, personal, shared])
+
     def test_nearest_and_import(self):
         p = self.app("client")
         self.assertEqual(discover(p / "src"), p)

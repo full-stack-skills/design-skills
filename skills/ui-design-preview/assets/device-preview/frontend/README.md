@@ -1,5 +1,7 @@
 # AgentScope · Ant Design 交互预览
 
+安装 Python Playwright 并准备 Chrome 后，执行 `python3 verify_antd.py --channel chrome --output /tmp/ui-preview-check`。可用 `--executable` 指定浏览器路径。优先验收 dist，缺少构建时使用随包页面。执行 `node publish.mjs` 仅回收旧清单校验一致且新构建不再使用的主包，并更新 SHA256SUMS。
+
 React 18 + Ant Design 5（Pad / 评审工具栏）+ Ant Design Mobile 5（Phone）。开发时为 React 应用，交付为静态 HTML、JS、CSS；HTTP 静态服务器即可运行，不需要 Node 运行服务、CDN 或后端。
 
 ## 构建与运行

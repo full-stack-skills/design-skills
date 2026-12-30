@@ -211,3 +211,17 @@ demos/**/*.mp4
 !skills/ui-design-system/examples/stacks/*/pages.json
 !skills/ui-design-system/examples/stacks/tauri/tauri.conf.json
 !skills/ui-design-system/examples/stacks/tauri/Cargo.lock
+
+# React 预览的嵌入配置和随附的已核对样例记录
+!skills/ui-design-preview/assets/device-preview/frontend/src/device_presets.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/action-matrix.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/codex-source-style-audit.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/composer-finish-panel-audit.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/composer-panel-audit.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/flow-matrix.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/layout-stability.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/matrix-audit.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/model-density.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/model-layout-audit.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/select-matrix.json
+!skills/ui-design-preview/assets/device-preview/frontend/evidence/verification.json

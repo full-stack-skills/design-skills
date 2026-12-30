@@ -1,0 +1,96 @@
+{
+  "phone": [
+    [
+      "iphone-se",
+      "iPhone SE",
+      375,
+      667
+    ],
+    [
+      "standard",
+      "iPhone 16",
+      393,
+      852
+    ],
+    [
+      "iphone-16-pro-max",
+      "iPhone 16 Pro Max",
+      440,
+      956
+    ],
+    [
+      "pixel-9",
+      "Pixel 9",
+      412,
+      924
+    ],
+    [
+      "pixel-9-pro",
+      "Pixel 9 Pro",
+      427,
+      952
+    ],
+    [
+      "pixel-10",
+      "Pixel 10",
+      412,
+      924
+    ],
+    [
+      "samsung-galaxy-a55",
+      "Samsung Galaxy A55",
+      360,
+      800
+    ],
+    [
+      "pixel-9-pro-fold",
+      "Pixel 9 Pro Fold（折叠）",
+      412,
+      922
+    ],
+    [
+      "galaxy-z-fold-6",
+      "Galaxy Z Fold 6（折叠）",
+      412,
+      968
+    ]
+  ],
+  "pad": [
+    [
+      "standard",
+      "iPad Mini",
+      768,
+      1024
+    ],
+    [
+      "ipad-pro-13",
+      "iPad Pro 13",
+      1032,
+      1376
+    ],
+    [
+      "surface-pro-10",
+      "Surface Pro 10",
+      960,
+      1440
+    ],
+    [
+      "pixel-9-pro-fold",
+      "Pixel 9 Pro Fold（展开）",
+      836,
+      842
+    ],
+    [
+      "galaxy-z-fold-6",
+      "Galaxy Z Fold 6（展开）",
+      744,
+      860
+    ],
+    [
+      "nest-hub-max",
+      "Nest Hub Max",
+      1280,
+      800
+    ]
+  ]
+}

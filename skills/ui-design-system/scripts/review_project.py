@@ -10,7 +10,7 @@ from pathlib import Path
 
 from native_review import claude_turn, codex_turn, probe
 from project_routes import imports_agents
-from review_cycle import contains, read_path
+from review_cycle import guide_roots, contains, read_path
 from review_transfer import load, require, unique, write
 from verify_shots import digest
 
@@ -158,7 +158,7 @@ def main():
     parser.add_argument("--host", choices=["codex", "claude"], required=True)
     parser.add_argument("--run-hosts", action="store_true", required=True)
     parser.add_argument("--profile", type=Path, default=Path("ui-review.json"))
-    parser.add_argument("--skills-root", type=Path, default=Path.home() / ".agents/skills")
+    parser.add_argument("--skills-root", type=Path, action="append")
     parser.add_argument("--repair-program", type=Path)
     parser.add_argument("--probe-claude", action="store_true")
     parser.add_argument("--output", type=Path)
@@ -206,8 +206,7 @@ def main():
         "--retry-text",
         "--task",
         args.task,
-        "--skills-root",
-        str(args.skills_root),
+        *(arg for root in (args.skills_root or guide_roots()) for arg in ("--skills-root", str(root))),
         *flags,
     ]
     # 启动时输出目录需全新，入口凭证和校验图保存在相邻目录。

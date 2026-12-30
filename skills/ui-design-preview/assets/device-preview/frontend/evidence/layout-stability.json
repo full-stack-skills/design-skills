@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "phone settings geometry dark",
+    "pad settings geometry dark",
+    "focus, input, modal closure stable dark",
+    "phone settings geometry light",
+    "pad settings geometry light",
+    "focus, input, modal closure stable light"
+  ]
+}

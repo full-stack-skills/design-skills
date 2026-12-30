@@ -2,6 +2,8 @@
 
 # design-skills
 
+Version 1.16.0 ships a rebuildable React preview with 28 scenes, light/dark checks and three standalone viewports. Automatic page review now looks up specialist skills in explicit roots, the installed package and user skill directories.
+
 **Design and product experience skills — UI tools, feature design, navigation, continuity**
 
 [![GitHub](https://img.shields.io/badge/github-full--stack--skills%2Fdesign-skills-green.svg)](https://github.com/full-stack-skills/design-skills)

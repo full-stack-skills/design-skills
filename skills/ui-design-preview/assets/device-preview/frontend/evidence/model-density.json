@@ -1,0 +1,412 @@
+{
+  "cases": 58,
+  "passed": true,
+  "results": [
+    [
+      "light",
+      "phone",
+      "iPhone SE",
+      375,
+      667
+    ],
+    [
+      "light",
+      "phone",
+      "iPhone SE",
+      667,
+      375
+    ],
+    [
+      "light",
+      "phone",
+      "iPhone 16",
+      393,
+      852
+    ],
+    [
+      "light",
+      "phone",
+      "iPhone 16",
+      852,
+      393
+    ],
+    [
+      "light",
+      "phone",
+      "iPhone 16 Pro Max",
+      440,
+      956
+    ],
+    [
+      "light",
+      "phone",
+      "iPhone 16 Pro Max",
+      956,
+      440
+    ],
+    [
+      "light",
+      "phone",
+      "Pixel 9",
+      412,
+      924
+    ],
+    [
+      "light",
+      "phone",
+      "Pixel 9",
+      924,
+      412
+    ],
+    [
+      "light",
+      "phone",
+      "Pixel 9 Pro",
+      427,
+      952
+    ],
+    [
+      "light",
+      "phone",
+      "Pixel 9 Pro",
+      952,
+      427
+    ],
+    [
+      "light",
+      "phone",
+      "Pixel 10",
+      412,
+      924
+    ],
+    [
+      "light",
+      "phone",
+      "Pixel 10",
+      924,
+      412
+    ],
+    [
+      "light",
+      "phone",
+      "Samsung Galaxy A55",
+      360,
+      800
+    ],
+    [
+      "light",
+      "phone",
+      "Samsung Galaxy A55",
+      800,
+      360
+    ],
+    [
+      "light",
+      "phone",
+      "Pixel 9 Pro Fold（折叠）",
+      412,
+      922
+    ],
+    [
+      "light",
+      "phone",
+      "Pixel 9 Pro Fold（折叠）",
+      922,
+      412
+    ],
+    [
+      "light",
+      "phone",
+      "Galaxy Z Fold 6（折叠）",
+      412,
+      968
+    ],
+    [
+      "light",
+      "phone",
+      "Galaxy Z Fold 6（折叠）",
+      968,
+      412
+    ],
+    [
+      "light",
+      "pad",
+      "iPad Mini",
+      768,
+      1024
+    ],
+    [
+      "light",
+      "pad",
+      "iPad Mini",
+      1024,
+      768
+    ],
+    [
+      "light",
+      "pad",
+      "iPad Pro 13",
+      1032,
+      1376
+    ],
+    [
+      "light",
+      "pad",
+      "iPad Pro 13",
+      1376,
+      1032
+    ],
+    [
+      "light",
+      "pad",
+      "Surface Pro 10",
+      960,
+      1440
+    ],
+    [
+      "light",
+      "pad",
+      "Surface Pro 10",
+      1440,
+      960
+    ],
+    [
+      "light",
+      "pad",
+      "Pixel 9 Pro Fold（展开）",
+      836,
+      842
+    ],
+    [
+      "light",
+      "pad",
+      "Pixel 9 Pro Fold（展开）",
+      842,
+      836
+    ],
+    [
+      "light",
+      "pad",
+      "Galaxy Z Fold 6（展开）",
+      744,
+      860
+    ],
+    [
+      "light",
+      "pad",
+      "Galaxy Z Fold 6（展开）",
+      860,
+      744
+    ],
+    [
+      "light",
+      "pad",
+      "Nest Hub Max",
+      1280,
+      800
+    ],
+    [
+      "dark",
+      "phone",
+      "iPhone SE",
+      375,
+      667
+    ],
+    [
+      "dark",
+      "phone",
+      "iPhone SE",
+      667,
+      375
+    ],
+    [
+      "dark",
+      "phone",
+      "iPhone 16",
+      393,
+      852
+    ],
+    [
+      "dark",
+      "phone",
+      "iPhone 16",
+      852,
+      393
+    ],
+    [
+      "dark",
+      "phone",
+      "iPhone 16 Pro Max",
+      440,
+      956
+    ],
+    [
+      "dark",
+      "phone",
+      "iPhone 16 Pro Max",
+      956,
+      440
+    ],
+    [
+      "dark",
+      "phone",
+      "Pixel 9",
+      412,
+      924
+    ],
+    [
+      "dark",
+      "phone",
+      "Pixel 9",
+      924,
+      412
+    ],
+    [
+      "dark",
+      "phone",
+      "Pixel 9 Pro",
+      427,
+      952
+    ],
+    [
+      "dark",
+      "phone",
+      "Pixel 9 Pro",
+      952,
+      427
+    ],
+    [
+      "dark",
+      "phone",
+      "Pixel 10",
+      412,
+      924
+    ],
+    [
+      "dark",
+      "phone",
+      "Pixel 10",
+      924,
+      412
+    ],
+    [
+      "dark",
+      "phone",
+      "Samsung Galaxy A55",
+      360,
+      800
+    ],
+    [
+      "dark",
+      "phone",
+      "Samsung Galaxy A55",
+      800,
+      360
+    ],
+    [
+      "dark",
+      "phone",
+      "Pixel 9 Pro Fold（折叠）",
+      412,
+      922
+    ],
+    [
+      "dark",
+      "phone",
+      "Pixel 9 Pro Fold（折叠）",
+      922,
+      412
+    ],
+    [
+      "dark",
+      "phone",
+      "Galaxy Z Fold 6（折叠）",
+      412,
+      968
+    ],
+    [
+      "dark",
+      "phone",
+      "Galaxy Z Fold 6（折叠）",
+      968,
+      412
+    ],
+    [
+      "dark",
+      "pad",
+      "iPad Mini",
+      768,
+      1024
+    ],
+    [
+      "dark",
+      "pad",
+      "iPad Mini",
+      1024,
+      768
+    ],
+    [
+      "dark",
+      "pad",
+      "iPad Pro 13",
+      1032,
+      1376
+    ],
+    [
+      "dark",
+      "pad",
+      "iPad Pro 13",
+      1376,
+      1032
+    ],
+    [
+      "dark",
+      "pad",
+      "Surface Pro 10",
+      960,
+      1440
+    ],
+    [
+      "dark",
+      "pad",
+      "Surface Pro 10",
+      1440,
+      960
+    ],
+    [
+      "dark",
+      "pad",
+      "Pixel 9 Pro Fold（展开）",
+      836,
+      842
+    ],
+    [
+      "dark",
+      "pad",
+      "Pixel 9 Pro Fold（展开）",
+      842,
+      836
+    ],
+    [
+      "dark",
+      "pad",
+      "Galaxy Z Fold 6（展开）",
+      744,
+      860
+    ],
+    [
+      "dark",
+      "pad",
+      "Galaxy Z Fold 6（展开）",
+      860,
+      744
+    ],
+    [
+      "dark",
+      "pad",
+      "Nest Hub Max",
+      1280,
+      800
+    ]
+  ]
+}

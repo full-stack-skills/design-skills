@@ -1,0 +1,3197 @@
+{
+  "cases": 290,
+  "failing": 0,
+  "results": [
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "iPhone SE",
+      "orientation": "portrait",
+      "size": [
+        375,
+        667
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "iPhone SE",
+      "orientation": "landscape",
+      "size": [
+        667,
+        375
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "iPhone 16",
+      "orientation": "portrait",
+      "size": [
+        393,
+        852
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "iPhone 16",
+      "orientation": "landscape",
+      "size": [
+        852,
+        393
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "portrait",
+      "size": [
+        440,
+        956
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "landscape",
+      "size": [
+        956,
+        440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Pixel 9",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Pixel 9",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Pixel 9 Pro",
+      "orientation": "portrait",
+      "size": [
+        427,
+        952
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Pixel 9 Pro",
+      "orientation": "landscape",
+      "size": [
+        952,
+        427
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Pixel 10",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Pixel 10",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Samsung Galaxy A55",
+      "orientation": "portrait",
+      "size": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Samsung Galaxy A55",
+      "orientation": "landscape",
+      "size": [
+        800,
+        360
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        922
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "landscape",
+      "size": [
+        922,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        968
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "landscape",
+      "size": [
+        968,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "iPad Mini",
+      "orientation": "portrait",
+      "size": [
+        768,
+        1024
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "iPad Mini",
+      "orientation": "landscape",
+      "size": [
+        1024,
+        768
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "iPad Pro 13",
+      "orientation": "portrait",
+      "size": [
+        1032,
+        1376
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "iPad Pro 13",
+      "orientation": "landscape",
+      "size": [
+        1376,
+        1032
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Surface Pro 10",
+      "orientation": "portrait",
+      "size": [
+        960,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Surface Pro 10",
+      "orientation": "landscape",
+      "size": [
+        1440,
+        960
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "portrait",
+      "size": [
+        836,
+        842
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "landscape",
+      "size": [
+        842,
+        836
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "portrait",
+      "size": [
+        744,
+        860
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "landscape",
+      "size": [
+        860,
+        744
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model",
+      "device": "Nest Hub Max",
+      "orientation": "portrait",
+      "size": [
+        1280,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "iPhone SE",
+      "orientation": "portrait",
+      "size": [
+        375,
+        667
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "iPhone SE",
+      "orientation": "landscape",
+      "size": [
+        667,
+        375
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "iPhone 16",
+      "orientation": "portrait",
+      "size": [
+        393,
+        852
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "iPhone 16",
+      "orientation": "landscape",
+      "size": [
+        852,
+        393
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "portrait",
+      "size": [
+        440,
+        956
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "landscape",
+      "size": [
+        956,
+        440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Pixel 9",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Pixel 9",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro",
+      "orientation": "portrait",
+      "size": [
+        427,
+        952
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro",
+      "orientation": "landscape",
+      "size": [
+        952,
+        427
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Pixel 10",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Pixel 10",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Samsung Galaxy A55",
+      "orientation": "portrait",
+      "size": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Samsung Galaxy A55",
+      "orientation": "landscape",
+      "size": [
+        800,
+        360
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        922
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "landscape",
+      "size": [
+        922,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        968
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "landscape",
+      "size": [
+        968,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "iPad Mini",
+      "orientation": "portrait",
+      "size": [
+        768,
+        1024
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "iPad Mini",
+      "orientation": "landscape",
+      "size": [
+        1024,
+        768
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "iPad Pro 13",
+      "orientation": "portrait",
+      "size": [
+        1032,
+        1376
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "iPad Pro 13",
+      "orientation": "landscape",
+      "size": [
+        1376,
+        1032
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Surface Pro 10",
+      "orientation": "portrait",
+      "size": [
+        960,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Surface Pro 10",
+      "orientation": "landscape",
+      "size": [
+        1440,
+        960
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "portrait",
+      "size": [
+        836,
+        842
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "landscape",
+      "size": [
+        842,
+        836
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "portrait",
+      "size": [
+        744,
+        860
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "landscape",
+      "size": [
+        860,
+        744
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-providers",
+      "device": "Nest Hub Max",
+      "orientation": "portrait",
+      "size": [
+        1280,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "iPhone SE",
+      "orientation": "portrait",
+      "size": [
+        375,
+        667
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "iPhone SE",
+      "orientation": "landscape",
+      "size": [
+        667,
+        375
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "iPhone 16",
+      "orientation": "portrait",
+      "size": [
+        393,
+        852
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "iPhone 16",
+      "orientation": "landscape",
+      "size": [
+        852,
+        393
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "portrait",
+      "size": [
+        440,
+        956
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "landscape",
+      "size": [
+        956,
+        440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Pixel 9",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Pixel 9",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro",
+      "orientation": "portrait",
+      "size": [
+        427,
+        952
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro",
+      "orientation": "landscape",
+      "size": [
+        952,
+        427
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Pixel 10",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Pixel 10",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Samsung Galaxy A55",
+      "orientation": "portrait",
+      "size": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Samsung Galaxy A55",
+      "orientation": "landscape",
+      "size": [
+        800,
+        360
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        922
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "landscape",
+      "size": [
+        922,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        968
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "landscape",
+      "size": [
+        968,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "iPad Mini",
+      "orientation": "portrait",
+      "size": [
+        768,
+        1024
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "iPad Mini",
+      "orientation": "landscape",
+      "size": [
+        1024,
+        768
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "iPad Pro 13",
+      "orientation": "portrait",
+      "size": [
+        1032,
+        1376
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "iPad Pro 13",
+      "orientation": "landscape",
+      "size": [
+        1376,
+        1032
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Surface Pro 10",
+      "orientation": "portrait",
+      "size": [
+        960,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Surface Pro 10",
+      "orientation": "landscape",
+      "size": [
+        1440,
+        960
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "portrait",
+      "size": [
+        836,
+        842
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "landscape",
+      "size": [
+        842,
+        836
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "portrait",
+      "size": [
+        744,
+        860
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "landscape",
+      "size": [
+        860,
+        744
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-detail",
+      "device": "Nest Hub Max",
+      "orientation": "portrait",
+      "size": [
+        1280,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "iPhone SE",
+      "orientation": "portrait",
+      "size": [
+        375,
+        667
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "iPhone SE",
+      "orientation": "landscape",
+      "size": [
+        667,
+        375
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "iPhone 16",
+      "orientation": "portrait",
+      "size": [
+        393,
+        852
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "iPhone 16",
+      "orientation": "landscape",
+      "size": [
+        852,
+        393
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "portrait",
+      "size": [
+        440,
+        956
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "landscape",
+      "size": [
+        956,
+        440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Pixel 9",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Pixel 9",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro",
+      "orientation": "portrait",
+      "size": [
+        427,
+        952
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro",
+      "orientation": "landscape",
+      "size": [
+        952,
+        427
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Pixel 10",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Pixel 10",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Samsung Galaxy A55",
+      "orientation": "portrait",
+      "size": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Samsung Galaxy A55",
+      "orientation": "landscape",
+      "size": [
+        800,
+        360
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        922
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "landscape",
+      "size": [
+        922,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        968
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "landscape",
+      "size": [
+        968,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "iPad Mini",
+      "orientation": "portrait",
+      "size": [
+        768,
+        1024
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "iPad Mini",
+      "orientation": "landscape",
+      "size": [
+        1024,
+        768
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "iPad Pro 13",
+      "orientation": "portrait",
+      "size": [
+        1032,
+        1376
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "iPad Pro 13",
+      "orientation": "landscape",
+      "size": [
+        1376,
+        1032
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Surface Pro 10",
+      "orientation": "portrait",
+      "size": [
+        960,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Surface Pro 10",
+      "orientation": "landscape",
+      "size": [
+        1440,
+        960
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "portrait",
+      "size": [
+        836,
+        842
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "landscape",
+      "size": [
+        842,
+        836
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "portrait",
+      "size": [
+        744,
+        860
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "landscape",
+      "size": [
+        860,
+        744
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-fetch",
+      "device": "Nest Hub Max",
+      "orientation": "portrait",
+      "size": [
+        1280,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "iPhone SE",
+      "orientation": "portrait",
+      "size": [
+        375,
+        667
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "iPhone SE",
+      "orientation": "landscape",
+      "size": [
+        667,
+        375
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "iPhone 16",
+      "orientation": "portrait",
+      "size": [
+        393,
+        852
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "iPhone 16",
+      "orientation": "landscape",
+      "size": [
+        852,
+        393
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "portrait",
+      "size": [
+        440,
+        956
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "landscape",
+      "size": [
+        956,
+        440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Pixel 9",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Pixel 9",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro",
+      "orientation": "portrait",
+      "size": [
+        427,
+        952
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro",
+      "orientation": "landscape",
+      "size": [
+        952,
+        427
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Pixel 10",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Pixel 10",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Samsung Galaxy A55",
+      "orientation": "portrait",
+      "size": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Samsung Galaxy A55",
+      "orientation": "landscape",
+      "size": [
+        800,
+        360
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        922
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "landscape",
+      "size": [
+        922,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        968
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "landscape",
+      "size": [
+        968,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "iPad Mini",
+      "orientation": "portrait",
+      "size": [
+        768,
+        1024
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "iPad Mini",
+      "orientation": "landscape",
+      "size": [
+        1024,
+        768
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "iPad Pro 13",
+      "orientation": "portrait",
+      "size": [
+        1032,
+        1376
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "iPad Pro 13",
+      "orientation": "landscape",
+      "size": [
+        1376,
+        1032
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Surface Pro 10",
+      "orientation": "portrait",
+      "size": [
+        960,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Surface Pro 10",
+      "orientation": "landscape",
+      "size": [
+        1440,
+        960
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "portrait",
+      "size": [
+        836,
+        842
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "landscape",
+      "size": [
+        842,
+        836
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "portrait",
+      "size": [
+        744,
+        860
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "landscape",
+      "size": [
+        860,
+        744
+      ],
+      "issues": []
+    },
+    {
+      "theme": "light",
+      "scene": "model-editor",
+      "device": "Nest Hub Max",
+      "orientation": "portrait",
+      "size": [
+        1280,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "iPhone SE",
+      "orientation": "portrait",
+      "size": [
+        375,
+        667
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "iPhone SE",
+      "orientation": "landscape",
+      "size": [
+        667,
+        375
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "iPhone 16",
+      "orientation": "portrait",
+      "size": [
+        393,
+        852
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "iPhone 16",
+      "orientation": "landscape",
+      "size": [
+        852,
+        393
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "portrait",
+      "size": [
+        440,
+        956
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "landscape",
+      "size": [
+        956,
+        440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Pixel 9",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Pixel 9",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Pixel 9 Pro",
+      "orientation": "portrait",
+      "size": [
+        427,
+        952
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Pixel 9 Pro",
+      "orientation": "landscape",
+      "size": [
+        952,
+        427
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Pixel 10",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Pixel 10",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Samsung Galaxy A55",
+      "orientation": "portrait",
+      "size": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Samsung Galaxy A55",
+      "orientation": "landscape",
+      "size": [
+        800,
+        360
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        922
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "landscape",
+      "size": [
+        922,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        968
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "landscape",
+      "size": [
+        968,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "iPad Mini",
+      "orientation": "portrait",
+      "size": [
+        768,
+        1024
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "iPad Mini",
+      "orientation": "landscape",
+      "size": [
+        1024,
+        768
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "iPad Pro 13",
+      "orientation": "portrait",
+      "size": [
+        1032,
+        1376
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "iPad Pro 13",
+      "orientation": "landscape",
+      "size": [
+        1376,
+        1032
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Surface Pro 10",
+      "orientation": "portrait",
+      "size": [
+        960,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Surface Pro 10",
+      "orientation": "landscape",
+      "size": [
+        1440,
+        960
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "portrait",
+      "size": [
+        836,
+        842
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "landscape",
+      "size": [
+        842,
+        836
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "portrait",
+      "size": [
+        744,
+        860
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "landscape",
+      "size": [
+        860,
+        744
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model",
+      "device": "Nest Hub Max",
+      "orientation": "portrait",
+      "size": [
+        1280,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "iPhone SE",
+      "orientation": "portrait",
+      "size": [
+        375,
+        667
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "iPhone SE",
+      "orientation": "landscape",
+      "size": [
+        667,
+        375
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "iPhone 16",
+      "orientation": "portrait",
+      "size": [
+        393,
+        852
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "iPhone 16",
+      "orientation": "landscape",
+      "size": [
+        852,
+        393
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "portrait",
+      "size": [
+        440,
+        956
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "landscape",
+      "size": [
+        956,
+        440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Pixel 9",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Pixel 9",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro",
+      "orientation": "portrait",
+      "size": [
+        427,
+        952
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro",
+      "orientation": "landscape",
+      "size": [
+        952,
+        427
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Pixel 10",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Pixel 10",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Samsung Galaxy A55",
+      "orientation": "portrait",
+      "size": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Samsung Galaxy A55",
+      "orientation": "landscape",
+      "size": [
+        800,
+        360
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        922
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "landscape",
+      "size": [
+        922,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        968
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "landscape",
+      "size": [
+        968,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "iPad Mini",
+      "orientation": "portrait",
+      "size": [
+        768,
+        1024
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "iPad Mini",
+      "orientation": "landscape",
+      "size": [
+        1024,
+        768
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "iPad Pro 13",
+      "orientation": "portrait",
+      "size": [
+        1032,
+        1376
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "iPad Pro 13",
+      "orientation": "landscape",
+      "size": [
+        1376,
+        1032
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Surface Pro 10",
+      "orientation": "portrait",
+      "size": [
+        960,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Surface Pro 10",
+      "orientation": "landscape",
+      "size": [
+        1440,
+        960
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "portrait",
+      "size": [
+        836,
+        842
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "landscape",
+      "size": [
+        842,
+        836
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "portrait",
+      "size": [
+        744,
+        860
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "landscape",
+      "size": [
+        860,
+        744
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-providers",
+      "device": "Nest Hub Max",
+      "orientation": "portrait",
+      "size": [
+        1280,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "iPhone SE",
+      "orientation": "portrait",
+      "size": [
+        375,
+        667
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "iPhone SE",
+      "orientation": "landscape",
+      "size": [
+        667,
+        375
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "iPhone 16",
+      "orientation": "portrait",
+      "size": [
+        393,
+        852
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "iPhone 16",
+      "orientation": "landscape",
+      "size": [
+        852,
+        393
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "portrait",
+      "size": [
+        440,
+        956
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "landscape",
+      "size": [
+        956,
+        440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Pixel 9",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Pixel 9",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro",
+      "orientation": "portrait",
+      "size": [
+        427,
+        952
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro",
+      "orientation": "landscape",
+      "size": [
+        952,
+        427
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Pixel 10",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Pixel 10",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Samsung Galaxy A55",
+      "orientation": "portrait",
+      "size": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Samsung Galaxy A55",
+      "orientation": "landscape",
+      "size": [
+        800,
+        360
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        922
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "landscape",
+      "size": [
+        922,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        968
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "landscape",
+      "size": [
+        968,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "iPad Mini",
+      "orientation": "portrait",
+      "size": [
+        768,
+        1024
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "iPad Mini",
+      "orientation": "landscape",
+      "size": [
+        1024,
+        768
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "iPad Pro 13",
+      "orientation": "portrait",
+      "size": [
+        1032,
+        1376
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "iPad Pro 13",
+      "orientation": "landscape",
+      "size": [
+        1376,
+        1032
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Surface Pro 10",
+      "orientation": "portrait",
+      "size": [
+        960,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Surface Pro 10",
+      "orientation": "landscape",
+      "size": [
+        1440,
+        960
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "portrait",
+      "size": [
+        836,
+        842
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "landscape",
+      "size": [
+        842,
+        836
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "portrait",
+      "size": [
+        744,
+        860
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "landscape",
+      "size": [
+        860,
+        744
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-detail",
+      "device": "Nest Hub Max",
+      "orientation": "portrait",
+      "size": [
+        1280,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "iPhone SE",
+      "orientation": "portrait",
+      "size": [
+        375,
+        667
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "iPhone SE",
+      "orientation": "landscape",
+      "size": [
+        667,
+        375
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "iPhone 16",
+      "orientation": "portrait",
+      "size": [
+        393,
+        852
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "iPhone 16",
+      "orientation": "landscape",
+      "size": [
+        852,
+        393
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "portrait",
+      "size": [
+        440,
+        956
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "landscape",
+      "size": [
+        956,
+        440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Pixel 9",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Pixel 9",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro",
+      "orientation": "portrait",
+      "size": [
+        427,
+        952
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro",
+      "orientation": "landscape",
+      "size": [
+        952,
+        427
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Pixel 10",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Pixel 10",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Samsung Galaxy A55",
+      "orientation": "portrait",
+      "size": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Samsung Galaxy A55",
+      "orientation": "landscape",
+      "size": [
+        800,
+        360
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        922
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "landscape",
+      "size": [
+        922,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        968
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "landscape",
+      "size": [
+        968,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "iPad Mini",
+      "orientation": "portrait",
+      "size": [
+        768,
+        1024
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "iPad Mini",
+      "orientation": "landscape",
+      "size": [
+        1024,
+        768
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "iPad Pro 13",
+      "orientation": "portrait",
+      "size": [
+        1032,
+        1376
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "iPad Pro 13",
+      "orientation": "landscape",
+      "size": [
+        1376,
+        1032
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Surface Pro 10",
+      "orientation": "portrait",
+      "size": [
+        960,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Surface Pro 10",
+      "orientation": "landscape",
+      "size": [
+        1440,
+        960
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "portrait",
+      "size": [
+        836,
+        842
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "landscape",
+      "size": [
+        842,
+        836
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "portrait",
+      "size": [
+        744,
+        860
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "landscape",
+      "size": [
+        860,
+        744
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-fetch",
+      "device": "Nest Hub Max",
+      "orientation": "portrait",
+      "size": [
+        1280,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "iPhone SE",
+      "orientation": "portrait",
+      "size": [
+        375,
+        667
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "iPhone SE",
+      "orientation": "landscape",
+      "size": [
+        667,
+        375
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "iPhone 16",
+      "orientation": "portrait",
+      "size": [
+        393,
+        852
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "iPhone 16",
+      "orientation": "landscape",
+      "size": [
+        852,
+        393
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "portrait",
+      "size": [
+        440,
+        956
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "iPhone 16 Pro Max",
+      "orientation": "landscape",
+      "size": [
+        956,
+        440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Pixel 9",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Pixel 9",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro",
+      "orientation": "portrait",
+      "size": [
+        427,
+        952
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro",
+      "orientation": "landscape",
+      "size": [
+        952,
+        427
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Pixel 10",
+      "orientation": "portrait",
+      "size": [
+        412,
+        924
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Pixel 10",
+      "orientation": "landscape",
+      "size": [
+        924,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Samsung Galaxy A55",
+      "orientation": "portrait",
+      "size": [
+        360,
+        800
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Samsung Galaxy A55",
+      "orientation": "landscape",
+      "size": [
+        800,
+        360
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        922
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro Fold（折叠）",
+      "orientation": "landscape",
+      "size": [
+        922,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "portrait",
+      "size": [
+        412,
+        968
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Galaxy Z Fold 6（折叠）",
+      "orientation": "landscape",
+      "size": [
+        968,
+        412
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "iPad Mini",
+      "orientation": "portrait",
+      "size": [
+        768,
+        1024
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "iPad Mini",
+      "orientation": "landscape",
+      "size": [
+        1024,
+        768
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "iPad Pro 13",
+      "orientation": "portrait",
+      "size": [
+        1032,
+        1376
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "iPad Pro 13",
+      "orientation": "landscape",
+      "size": [
+        1376,
+        1032
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Surface Pro 10",
+      "orientation": "portrait",
+      "size": [
+        960,
+        1440
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Surface Pro 10",
+      "orientation": "landscape",
+      "size": [
+        1440,
+        960
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "portrait",
+      "size": [
+        836,
+        842
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Pixel 9 Pro Fold（展开）",
+      "orientation": "landscape",
+      "size": [
+        842,
+        836
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "portrait",
+      "size": [
+        744,
+        860
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Galaxy Z Fold 6（展开）",
+      "orientation": "landscape",
+      "size": [
+        860,
+        744
+      ],
+      "issues": []
+    },
+    {
+      "theme": "dark",
+      "scene": "model-editor",
+      "device": "Nest Hub Max",
+      "orientation": "portrait",
+      "size": [
+        1280,
+        800
+      ],
+      "issues": []
+    }
+  ],
+  "errors": []
+}

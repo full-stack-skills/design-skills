@@ -10,6 +10,7 @@ from contextlib import redirect_stdout
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import os
 from native_review import codex_turn, claude_turn, evidence
 from review_transfer import (
     load,
@@ -292,6 +293,32 @@ def run_host(args, role, brief, directory):
     return reply
 
 
+def guide_roots(explicit=(), plugin=None, personal=None):
+    """按优先级查找已安装的专项技能，绝不扫描项目或其他插件缓存。"""
+    if plugin is None:
+        plugin = Path(__file__).resolve().parents[2]
+    if personal is None:
+        home = Path.home()
+        personal = []
+        hosts = [("CODEX_HOME", ".codex"), ("CLAUDE_CONFIG_DIR", ".claude")]
+        if os.environ.get("CLAUDECODE"):
+            hosts.reverse()
+        for key, directory in hosts:
+            base = Path(os.environ.get(key) or home / directory)
+            if base.is_absolute():
+                personal.append(base / "skills")
+        personal.append(home / ".agents/skills")
+    roots = []
+    for candidate in [*explicit, plugin, *personal]:
+        try:
+            root = candidate.resolve(strict=True)
+            if root.is_dir() and root not in roots:
+                roots.append(root)
+        except (OSError, RuntimeError):
+            continue
+    return roots
+
+
 def capture(args, source):
     cmd = [
         sys.executable,
@@ -307,9 +334,10 @@ def capture(args, source):
         args.ready,
         "--sizes",
         args.sizes,
-        "--skills-root",
-        str(args.skills_root),
     ]
+    roots = args.skills_root if isinstance(args.skills_root, list) else [args.skills_root]
+    for root in roots:
+        cmd.extend(["--skills-root", str(root)])
     for key in ("items", "resize_check"):
         if getattr(args, key):
             cmd.extend(["--" + key.replace("_", "-"), getattr(args, key)])
@@ -544,7 +572,7 @@ def main():
     p.add_argument("--align-left", nargs=2)
     p.add_argument("--sizes", default="1280x1024,768x1024,390x884")
     p.add_argument("--viewport-only", action="store_true")
-    p.add_argument("--skills-root", type=Path, required=True)
+    p.add_argument("--skills-root", type=Path, action="append", required=True)
     p.add_argument(
         "--run-hosts", action="store_true", required=True, help="授权两个本地 CLI 处理本批材料"
     )
@@ -562,7 +590,7 @@ def main():
     p.set_defaults(sender="claude-code", reviewer="codex", prompts=False, automatic=True)
     args = p.parse_args()
     args.app = args.app.resolve(strict=True)
-    args.skills_root = args.skills_root.resolve(strict=True)
+    args.skills_root = [root.resolve(strict=True) for root in args.skills_root]
     require(len(args.output.parts) == 1 and args.output.name != "..", "仅提供应用内一级目录名")
     args.output = args.app / args.output
     require(not args.output.is_symlink(), "禁止链接目录")

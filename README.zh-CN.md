@@ -2,6 +2,8 @@
 
 # design-skills
 
+1.16.0 提供可重建的 React 预览，覆盖 28 个场景、深浅主题和三种独立视口。自动页面验收按显式目录、当前包和用户技能目录查找专项规范。
+
 **设计与产品体验技能 — UI 工具、功能设计、导航设计、界面连续性**
 
 [![GitHub](https://img.shields.io/badge/github-full--stack--skills%2Fdesign-skills-green.svg)](https://github.com/full-stack-skills/design-skills)

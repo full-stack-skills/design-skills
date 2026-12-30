@@ -1,27 +1,62 @@
 """Verify the built static React preview through a real browser; no dev server required."""
 from pathlib import Path
-import argparse,json,re,threading
+import argparse,json,os,tempfile,threading
+from urllib.parse import urljoin
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
 from functools import partial
 from playwright.sync_api import sync_playwright,expect
 ROOT=Path(__file__).resolve().parent
-parser=argparse.ArgumentParser();parser.add_argument('--url');args=parser.parse_args()
+parser=argparse.ArgumentParser()
+parser.add_argument('--url', help='可信的 review.html 地址，留空则使用本地构建或随包静态页面')
+parser.add_argument('--output', type=Path, default=os.environ.get('PREVIEW_EVIDENCE_DIR'))
+browser=parser.add_mutually_exclusive_group()
+browser.add_argument('--channel', choices=['chrome','msedge','chromium'])
+browser.add_argument('--executable', type=Path)
+args=parser.parse_args()
+out=args.output.resolve() if args.output else Path(tempfile.mkdtemp(prefix='ui-preview-'))
+if ROOT.parent == out or ROOT.parent in out.parents:
+ parser.error('输出目录必须位于预览程序之外')
+out.mkdir(parents=True,exist_ok=True)
+print('Evidence:',out,flush=True)
+class LocalHandler(SimpleHTTPRequestHandler):
+ def log_message(self,*args): pass
+
 server=None
 if not args.url:
- server=ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,directory=str(ROOT/'dist')))
+ static=ROOT/'dist' if (ROOT/'dist/review.html').is_file() else ROOT.parent
+ server=ThreadingHTTPServer(('127.0.0.1',0),partial(LocalHandler,directory=str(static)))
  threading.Thread(target=server.serve_forever,daemon=True).start()
  args.url=f'http://127.0.0.1:{server.server_port}/review.html'
 scenes=['chat','drawer','conversation','work','discover','tasks','me','settings','general','appearance','model','model-providers','model-detail','model-fetch','model-editor','skills-import','agents-import','plugins-import','agents','plugins','mcp','skills','memory','commands','hooks','usage','search','detail']
-out=ROOT/'evidence';out.mkdir(exist_ok=True)
+
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless=True)
+ executable=args.executable or (None if args.channel else os.environ.get('BROWSER_EXECUTABLE_PATH'))
+ channel=args.channel or os.environ.get('VISUAL_TEST_CHANNEL') or ('chromium' if Path(p.chromium.executable_path).is_file() else 'chrome')
+ launch={'executable_path':str(executable)} if executable else {'channel':channel}
+ b=p.chromium.launch(**launch,headless=True)
  page=b.new_page(viewport={'width':1280,'height':1400});page.set_default_timeout(8000);errors=[];missing=[]
- page.on('pageerror',lambda e:errors.append(str(e)));page.on('response',lambda r:missing.append(r.url) if r.status>=400 else None)
+ def observe(tab):
+  tab.on('pageerror',lambda e:errors.append(e.name))
+  tab.on('response',lambda r:missing.append(r.status) if r.status>=400 else None)
+  tab.on('requestfailed',lambda r:missing.append(r.resource_type) if r.failure!='net::ERR_ABORTED' else None)
+ observe(page)
  phone=page.frame_locator('#phone');pad=page.frame_locator('#pad')
  def load(scene,theme='dark'):
   page.goto(args.url+'?page='+scene+'&theme='+theme);expect(phone.locator('.application')).to_be_visible();expect(pad.locator('.application')).to_be_visible()
  def text(f,name):return f.get_by_role('textbox',name=name,exact=True)
  def click(f,name):f.get_by_role('button',name=name,exact=True).click()
+ # 通过 React 评审器的真实选择器和开关检查跨端跳转。
+ load('model')
+ control=page.get_by_role('combobox',name='统一页面',exact=True)
+ page.locator('div.ant-select[aria-label=统一页面]').click()
+ control.press('ArrowDown')
+ control.press('Enter')
+ expect(page.locator('.inspector-pager')).to_contain_text('12 / 28')
+ for frame in (phone,pad):
+  expect(frame.locator('.application')).to_be_visible()
+ load('model-detail')
+ phone.locator('input[type=password]').fill('demo-only')
+ expect(pad.locator('input[type=password]')).to_have_value('')
  for theme in ['light','dark']:
   for scene in scenes:
    load(scene,theme)
@@ -50,8 +85,18 @@ with sync_playwright() as p:
  for f in [phone,pad]:
   for name in ['对话','工作','发现','任务','我的','设置']:expect(f.locator('.drawer').get_by_role('button',name=name,exact=True)).to_be_visible()
  load('chat');text(phone,'描述任务或提出问题').fill('你好');click(phone,'发送');expect(pad.locator('.messages')).to_contain_text('你好');expect(pad.locator('.messages')).to_contain_text('尚未接入模型服务')
+ for device,width,height in [('phone',390,884),('pad',768,1024),('desktop',1280,1024)]:
+  tab=b.new_page(viewport={'width':width,'height':height})
+  observe(tab)
+  tab.goto(urljoin(args.url,'index.html')+'?device='+device+'&page=chat&theme=light',wait_until='networkidle')
+  frame=tab.frame(name='phone' if device=='phone' else 'pad')
+  expect(frame.locator('.application')).to_be_visible()
+  assert frame.evaluate('[innerWidth,innerHeight]')==[width,height],device
+  assert frame.evaluate('document.body.scrollWidth<=innerWidth') and tab.evaluate('document.documentElement.scrollWidth<=innerWidth'),device
+  tab.screenshot(path=str(out/(device+'.png')))
+  tab.close()
  assert not errors,errors;assert not missing,missing
- result={'passed':True,'scene_theme_pairs':56,'devices':['393x852','768x1024'],'checks':['real-library-components','no-horizontal-overflow','text-and-multiline-sync','shared-save','toggle-sync','independent-rejoin','required-validation','manual-model','fetch-model-fixtures','link-import','zip-preview','task-create','drawer-parity','chat-demo'],'page_errors':errors,'missing_resources':missing}
+ result={'passed':True,'scene_theme_pairs':56,'devices':['393x852','768x1024'],'standalone':['390x884','768x1024','1280x1024'],'checks':['page-select','private-key-isolation','real-library-components','no-horizontal-overflow','text-and-multiline-sync','shared-save','toggle-sync','independent-rejoin','required-validation','manual-model','fetch-model-fixtures','link-import','zip-preview','task-create','drawer-parity','chat-demo'],'page_errors':errors,'missing_resources':missing}
  (out/'verification.json').write_text(json.dumps(result,ensure_ascii=False,indent=2));print(json.dumps(result,ensure_ascii=False));b.close()
 
 if server:server.shutdown();server.server_close()
