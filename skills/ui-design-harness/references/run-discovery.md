@@ -134,14 +134,14 @@ A corrupt unrelated ledger must not make all valid runs undiscoverable, but it m
 
 ## Resume sequence
 
-For a generic “continue” request:
+If the caller supplies the original `run_id`, inspect `status` directly. For a request to resume without an ID, use the original profile and scope to look up the run.
 
 ```text
-ensure-run
- -> returned unique active run
+find-run --active-only
+ -> unique active run with matching authority
  -> status
  -> computed_next_action
  -> dispatch/control/human/verification
 ```
 
-Do not start a new run until discovery proves that no matching active run exists.
+For no match, confirm the original identity before proceeding. Resolve multiple matches or changed authority before resuming. Use `ensure-run` only when creation is authorized and the profile has `entry_mode` set to `start`. For scoped feedback, use `correct` on the original `run_id` with its original profile.

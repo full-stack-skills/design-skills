@@ -6,14 +6,14 @@ Before selecting a profile, classify specification-only requests. Complete funct
 
 ## Harness profile routing
 
-Choose the narrowest built-in profile before starting a new multi-stage run:
+Choose the narrowest built-in profile for the requested task. Check its `entry_mode` before creating a run. Only `start` profiles can create runs.
 
 | Task | Profile |
 |---|---|
 | New product/feature to UI | `product-to-ui` |
 | Continue one approved page family | `existing-product-next-page` |
 | Batch sibling pages with one shell | `page-family-batch` |
-| Scoped correction | `design-correction` |
+| Scoped correction | `design-correction` uses `correct` with the existing `run_id`. Keep the original profile and its stage plan. |
 | Stitch-centric high-fidelity delivery | `stitch-high-fidelity-delivery` |
 | Approved design to implementation handoff | `design-to-implementation` |
 

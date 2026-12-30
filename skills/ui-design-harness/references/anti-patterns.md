@@ -41,3 +41,9 @@
 **Failure:** Multiple pages each recreate the shared shell independently.
 
 **Fix:** Pin one shared baseline version and require child tasks to reference it.
+
+## 中文复核示例
+
+- 容易误判的做法是把一次预览成功当作完成全部交付。
+- 保留每轮输入、预览结果和未满足条件，按当前确认状态继续。
+- 从中断的评审阶段恢复，核对预览版本并验证修改后仍能重现原问题或确认已修复。缺少输入时标记待复核，不用相邻页面的结果代替。

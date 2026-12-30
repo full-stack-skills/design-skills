@@ -16,6 +16,9 @@ jobs:
       - run: python3 scripts/lint_skills.py
       - name: Check published skill inventory and required resources
         run: python3 scripts/check_distribution.py
+      - name: Check correction routing and resumption on the original run
+        working-directory: tests
+        run: python3 -m unittest -v test_design_correction
       - name: Check functional design fixtures and source snapshots
         run: python3 -m unittest discover -s skills/ui-design-spec/scripts -p 'test_*.py'
       - name: Check complete functional design example
