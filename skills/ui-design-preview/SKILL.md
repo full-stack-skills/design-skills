@@ -1,6 +1,6 @@
 ---
 name: ui-design-preview
-description: Build runnable local UI previews with synchronized page/theme switching and fixed device viewports. Use for interactive prototype previews, Phone/Pad comparisons, independent side-by-side review, and portable preview delivery.
+description: "用户需要跨端预览时使用。例如“检查预约详情在三种屏幕的状态同步”。Build runnable local UI previews with synchronized page/theme switching and fixed device viewports. Use for interactive prototype previews, Phone, Tablet and Desktop comparisons, independent side-by-side review, and portable preview delivery."
 license: Apache-2.0
 ---
 
@@ -63,3 +63,58 @@ license: Apache-2.0
 ## Keywords
 
 React, Ant Design, Ant Design Mobile, UI preview, synchronized preview, static build, 多设备对照, 操作同步, 静态交付
+
+## 现场问答 · 跨端预览
+
+- “请检查预约详情在三种屏幕的状态同步。”
+- “手机切到失败态而桌面仍显示正常，帮我核对原因。”
+- “请把跨端预览的依据整理成团队复核表。”
+
+### 快速入门与能力边界
+
+| 判断 | 本次任务的处理方式 |
+|---|---|
+| 擅长处理 | 复现入口、切换视口、对照交互状态。多项请求先确认对象，再处理依赖该对象的任务 |
+| 需要材料 | 入口路由、视口和同一份演示数据。涉及复验时另附期望界面状态。可先用脱敏样本演练，缺少真实条件时明确列出影响 |
+| 不适用 | 缩放同一张截图冒充响应式验收、把模拟数据当真机结果、发布预览到公网。分别渲染并实际触发相同操作 |
+
+**验证示例**　同一预约在三种尺寸都要实际触发失败态，单独记录桌面端未同步的问题。
+
+**Q1：什么时候使用？** 需要跨端预览时。先核对入口路由、视口和同一份演示数据，沿用上文规定的触发条件和授权范围。
+
+**Q2：遇到「手机切到失败态而桌面仍显示正常」怎么办？** 在同一页面标识下逐端核对状态、时间和可交互内容。
+
+**Q3：输入不全如何继续？** 标明假设，先列已确认事实和缺失材料。只在目标或权限不确定时暂停依赖该条件的操作。
+
+**Q4：哪些操作不适用？** 不要缩放同一张截图冒充响应式验收。分别渲染并实际触发相同操作。常见错误见[反模式](references/anti-patterns.md)。
+
+**Q5：个人和团队如何选择输出？** 个人可只要结论和下一步，团队可指定按对象列出输入、观察、判断依据及复验条件。
+
+**Q6：如何安全交接？** 只保留脱敏的定位信息和必要证据，不记录凭据。跨版本或宿主复验时加载[进阶问答](references/faq-deep.md)。
+
+## 禁止行为
+
+- 禁止笼统追问。若材料有缺口，先交付注明假设的可用部分，再按实际缺项提示“需要补充以下材料”，只列缺少的入口路由、视口和同一份演示数据。
+- 不得缩放同一张截图冒充响应式验收。不披露敏感原文，不把未核实的内容写成事实。见[请求与答复示例](references/examples.md)。
+
+## 从当前材料判断下一步
+
+先定位页面路由，分别打开独立的手机、平板、桌面预览。用同一测试记录切换加载、成功、空态和失败，对照三端业务状态是否同步。滚动位置、展开项等视口局部状态单独核验。只读观察不修改布局。未渲染的尺寸单列。
+
+## 多端预览操作单
+
+以下三端检查适用于明确要求联动的项目。内置案例默认对照 Phone 和 Pad，桌面端需按目标项目接入。先列出场景约定的共享状态与各端局部状态，例如联动弹窗可共享，独立抽屉与滚动位置各自保留。
+
+For a three-device review, connect the actual desktop view alongside the phone and tablet. The bundled two-device example alone cannot verify desktop behavior. Define which states are shared before testing. A linked dialog may be shared while device-local drawers and scroll positions stay independent.
+
+先打开同一已确认版本和同一条记录，再切换页面核对三端路由和当前对象。分别在手机、平板、桌面设置不同滚动位置和展开项。通过授权的预览数据改变一次业务状态，检查三端同步且各端滚动、展开互不影响。模拟一个视口超时，恢复后重试并检查迟到响应不覆盖新状态。只核对现有布局，缺少预览时列出待测项。
+
+## 没有运行权限时的交付示范
+
+> 先索取入口和同一份演示数据。手机、平板、桌面打开同一记录，切换页面检查路由，分别滚动与展开，再在一端改变业务状态。三端状态应同步，滚动与展开各自保留。模拟一端超时后重试，旧响应不得覆盖。只核对，不改布局。
+
+把上述操作作为待验步骤交给值班人员。没有预览证据时不宣称已同步。
+
+### 预览联动的判定
+
+先让三个视口的抽屉开关和滚动位置故意不同，再改一次共享业务数据。通过条件为三端读到同一业务结果，同时各端分别保有原来的抽屉和滚动位置。
