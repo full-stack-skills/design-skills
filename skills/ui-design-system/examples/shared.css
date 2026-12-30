@@ -1,0 +1,32 @@
+/* 原生外壳与语义角色。组件外观由各自 Provider 或端内变量控制。 */
+* {box-sizing:border-box}
+:root {
+  --ink:#192d41; --muted:#506379; --accent:#2059c9; --paper:white; --bg:#f4f7fa;
+  --edge:#d8e0ea; --inset:clamp(16px,4vw,52px); --gap:16px; --radius:14px;
+  --font:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;
+  --title:clamp(1.6rem,3.6vw,2.4rem); --small:.875rem;
+  --control:44px; --ring:#126dcc;
+}
+body {margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 var(--font);overflow-wrap:anywhere}
+h1,h2,h3,p,figure {margin:0}
+h1,h2,h3 {line-height:1.3;letter-spacing:-.02em}
+h1 {font-size:var(--title)}
+h2 {font-size:1.18rem}
+small,.meta {font-size:var(--small);color:var(--muted)}
+:where(button,input,select,textarea){font:inherit;color:inherit;max-width:100%;min-width:0}
+:where(button){border:1px solid var(--edge);border-radius:9px;background:var(--paper);min-height:var(--control);padding:7px 14px;cursor:pointer}
+:where(button:enabled:hover){border-color:var(--accent);color:var(--accent)}
+:where(button[aria-pressed=true],button.primary){background:var(--accent);color:white;border-color:var(--accent)}
+:where(button:disabled){cursor:not-allowed;color:var(--muted)}
+:where(input,select,textarea){padding:8px 12px;border:1px solid var(--edge);border-radius:8px;background:var(--paper)}
+:focus-visible {outline:3px solid var(--ring);outline-offset:2px}
+.wrap {width:min(1160px,100% - 2 * var(--inset));margin:auto;padding:28px 0 56px}
+.row {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.between {justify-content:space-between}
+.row>* {min-width:0}
+.brand {display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.04em}
+.brand::before {content:"";width:22px;height:22px;flex:none;background:var(--accent);border-radius:3px 11px;transform:rotate(-10deg)}
+.surface {background:var(--paper);border-radius:var(--radius);border:1px solid var(--edge);padding:clamp(14px,2vw,28px)}
+dialog {color:inherit;border:1px solid var(--edge);border-radius:var(--radius);max-width:min(92vw,480px);padding:24px}
+dialog::backdrop {background:#13243866}
+[hidden]{display:none!important}

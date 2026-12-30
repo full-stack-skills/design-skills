@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@toolsetlink/upgradelink-api-typescript": "2.4.1",
+    "ee-core": "5.0.3",
+    "electron": "39.2.7"
+  },
+  "main": "main.cjs",
+  "name": "local-design-lab"
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>业务场景实测手册</title><link rel="stylesheet" href="shared.css">
+<style>
+.wrap{max-width:940px}header{margin-bottom:36px}h1+p{margin:10px 0 32px;color:var(--muted)}
+article{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:16px;padding:24px 0;border-top:1px solid var(--edge)}
+b{font-size:1.35rem;color:var(--accent);font-variant-numeric:tabular-nums}h2{margin:4px 0 8px}
+a{color:var(--accent);display:inline-block;padding:10px 0;text-underline-offset:4px}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:680px){article{grid-template-columns:32px minmax(0,1fr);align-items:start}nav{grid-column:2}}
+</style></head>
+<body><main class="wrap"><header class="row between"><span class="brand">设计工具箱</span><a href="index.html">六套规范速查 ↗</a></header>
+<h1>五个业务场景</h1><p>直接打开页面，照着每条路径操作。数据只在本页内存中变化，刷新即可复原。</p>
+<a href="vue/index.html">另外五个 Vue 与 uni-app 实例 ↗</a>
+<div id="examples"></div>
+<footer class="meta">组件示例附源码、依赖锁与 <a href="THIRD-PARTY.txt">第三方许可</a>。无需安装即可浏览，重建方式见技能内的视觉验收指南。</footer>
+</main>
+<script>
+const cases=[
+ ['mobile-app','移动预约','React · Ant Design Mobile','选周日 18 日的 14:00 提交，遇到满额后改选 15:30，确认后取消。'],
+ ['enterprise-admin','订单出库','React · Ant Design 5','筛选 8041，勾选后缩窗，核对客户与金额。先返回修改，再确认出库。'],
+ ['dashboard','门店经营周报','Vue 3','选西区和周三，对照总量与单日贡献，暂停同步后重新连接。'],
+ ['collaboration-tool','任务协作','原生 Web · 流式工作区','编辑交付清单，保留草稿缩窗。移动到已完成，保存后撤销。'],
+ ['content-website','摄影手册','原生 Web · 阅读版式','搜索曝光，跳至章节，切换大字阅读。无匹配时清除搜索。']
+]
+for(const [i,[path,title,tech,story]] of cases.entries()){
+ document.querySelector('#examples').insertAdjacentHTML('beforeend',`<article><b>0${i+1}</b><div><small>${tech}</small><h2>${title}</h2><p>${story}</p></div><nav><a href="${path}/index.html" aria-label="打开${title}">打开页面 ↗</a><a href="${path}/DESIGN.md" aria-label="${title}设计说明">设计说明</a></nav></article>`)
+}
+</script></body></html>

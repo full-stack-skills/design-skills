@@ -195,3 +195,19 @@ demos/**/*.mp4
 # Product interface specification example resources.
 !skills/product-interface-spec/examples/**/*.json
 !skills/product-interface-spec/examples/*.json
+
+# Rebuildable framework examples in the independent design-system skill.
+!skills/ui-design-system/examples/package.json
+!skills/ui-design-system/examples/package-lock.json
+!skills/ui-design-system/examples/vue/*/package.json
+!skills/ui-design-system/examples/vue/*/package-lock.json
+!skills/ui-design-system/examples/vue/uni/pages.json
+!skills/ui-design-system/examples/vue/uni/manifest.json
+
+# ui-design-system 可重建的前端与桌面演示输入
+!skills/ui-design-system/examples/stacks/*/package.json
+!skills/ui-design-system/examples/stacks/*/package-lock.json
+!skills/ui-design-system/examples/stacks/*/manifest.json
+!skills/ui-design-system/examples/stacks/*/pages.json
+!skills/ui-design-system/examples/stacks/tauri/tauri.conf.json
+!skills/ui-design-system/examples/stacks/tauri/Cargo.lock

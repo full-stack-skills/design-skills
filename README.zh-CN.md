@@ -24,7 +24,7 @@
 
 **设计工具技能** 是一组 AI 编码智能体技能，属于 [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) 生态，由 [PartMe.AI](https://github.com/partme-ai) 维护。
 
-本包当前注册 **19 个技能**。每个技能是一个独立的 `SKILL.md` 文件，AI 智能体按需加载。
+本包当前注册 **20 个技能**。每个技能是一个独立的 `SKILL.md` 文件，AI 智能体按需加载。
 
 ## 📦 安装
 
@@ -38,7 +38,7 @@ npx skills add full-stack-skills/design-skills
 npx skills add full-stack-skills/design-skills --skill <skill-name>
 ```
 
-## 🎯 技能列表 (19)
+## 🎯 技能列表 (20)
 
 | 技能 | 描述 |
 |------|------|
@@ -54,6 +54,7 @@ npx skills add full-stack-skills/design-skills --skill <skill-name>
 | `ui-design-review` | 审查跨规格、导航、任务、提示词与设计资产的一致性，区分机械检查与判断检查，并在证据或权威未解决时阻止提升。 |
 | `ui-design-harness` | 以可恢复、证据驱动的运行状态执行设计类 SOP，编排专业技能、工具、审批、纠偏、对账与提升门禁。 |
 | `ui-design-theme` | 应用可复用的产物主题。 |
+| [ui-design-system](skills/ui-design-system/SKILL.md) | 以实际前端框架、组件版本和主题为准，维护 DESIGN.md 与令牌。含[五种通用业务场景](skills/ui-design-system/examples/business.html)、[五种 Vue 与 uni-app 实例](skills/ui-design-system/examples/vue/index.html)和多视口检查。 [13 个分技术栈业务示例与复验](skills/ui-design-system/examples/stacks/BUILD.md) · [双宿主自动复核与修复后复验](skills/ui-design-system/references/visual-verification.md#自动复核与复验) · [项目自然语言入口](skills/ui-design-system/references/visual-verification.md#自然语言入口) · [自动发现、预览与修复](skills/ui-design-system/references/visual-verification.md#自动发现与预览) · [无项目路由的宿主直测](skills/ui-design-system/references/visual-verification.md#无项目路由的宿主直测) · [可选响应式实测入口](skills/ui-design-system/references/visual-verification.md#只加技能入口不接入用户或项目指令) |
 | `remotion` | 使用 Remotion 制作程序化视频。 |
 | `ui-design-visual` | 制作高保真 HTML 设计原型。 |
 | [ui-design-use](skills/ui-design-use/SKILL.md) | 前端设计统一分流入口，由技能源库维护并供插件按固定版本同步。 |

@@ -1,0 +1,1 @@
+{"pages":[{"path":"pages/home/index","style":{"navigationStyle":"custom","navigationBarTitleText":"门店经营"}}],"easycom":{"custom":{"^u-(.*)":"uview-ui/components/u-$1/u-$1.vue"}}}

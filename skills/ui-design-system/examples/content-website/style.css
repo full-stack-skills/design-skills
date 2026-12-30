@@ -1,0 +1,25 @@
+:root {--bg:#fffdf6;--ink:#283530;--accent:#934729;--muted:#64645a;--edge:#dfdccc}
+.wrap {max-width:1080px}
+header {padding-bottom:18px;border-bottom:1px solid var(--edge)}
+.brand {font:700 1.3rem Georgia,"Songti SC",serif;letter-spacing:.15em}
+.book {display:grid;gap:36px;margin-top:32px;align-items:start}
+nav {display:grid;gap:4px}
+nav .row {margin:12px 0;gap:8px}
+input {flex:1 1 7rem;width:100%}
+#feedback {color:var(--accent)}
+a {display:block;text-decoration:none;color:var(--accent);padding:10px 0;min-height:var(--control)}
+nav a {border-top:1px solid var(--edge)}
+a:hover {text-decoration:underline}
+article {max-width:720px;font:1.125rem/1.95 Georgia,"Songti SC","STSong",serif}
+article.large {font-size:1.45rem}
+.eyebrow {color:var(--accent);font:600 var(--small)/1.5 var(--font)}
+h1 {font-size:clamp(2rem,5vw,3.6rem);margin:10px 0;letter-spacing:.02em}
+figure {margin:24px 0}
+svg {width:100%;display:block}
+figcaption {color:var(--muted);font:var(--small)/1.55 var(--font);margin-top:10px}
+section {margin:36px 0;scroll-margin:20px}
+section h2 {font-size:1.33em}
+section p {margin:12px 0}
+section:target h2 {color:var(--accent)}
+@media(min-width:840px){.book {grid-template-columns:minmax(200px,24%) minmax(0,1fr);gap:6%}}
+.brand::before {clip-path:polygon(0 90%,38% 18%,55% 46%,71% 26%,100% 90%);transform:none;border-radius:0}

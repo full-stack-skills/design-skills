@@ -1,0 +1,8 @@
+:root{--bg:#f6f5fa;--primary:#563baa;--ink:#242137;--muted:#615f74;--line:#e1dfea;--shape:50% 50% 50% 6px}
+.item{border-top:1px solid var(--line);margin-top:16px;padding-top:16px;font-variant-numeric:tabular-nums}
+section>p{margin:8px 0 22px}
+.amount{font-size:34px;font-weight:650;letter-spacing:-.02em;margin:4px 0 16px}
+.tip{padding:12px;background:#fff6e6;color:#85450e;font-size:14px;border-radius:8px}
+.actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,110px),1fr));gap:10px}
+.ant-modal-footer{display:flex;flex-wrap:wrap;justify-content:flex-end;row-gap:10px}
+@media(min-width:800px){.columns{grid-template-columns:1.35fr 1fr;align-items:start}}

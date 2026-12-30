@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@qiun/ucharts": "2.5.0-20230101",
+    "echarts": "5.6.0",
+    "uview-ui": "2.0.38"
+  }
+}

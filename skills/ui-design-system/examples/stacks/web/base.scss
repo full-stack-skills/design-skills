@@ -1,0 +1,28 @@
+$ink:#152f42;
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas,#f2f5f8);font:16px/1.6 system-ui,sans-serif;color:$ink}
+#app{width:min(1060px,100% - 36px);margin:auto;padding:28px 0 44px;--line:#d9e2eb}
+#app header,.spread,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#app header,.spread{justify-content:space-between}
+#app header{border-bottom:1px solid var(--line);padding-bottom:18px;color:#53667a;font-size:14px}
+#app header b{display:flex;gap:10px;align-items:center;color:$ink;font-size:17px}
+header b::before{content:"";width:21px;height:21px;background:var(--accent,#215997);border-radius:var(--shape,5px 10px 5px 5px)}
+#app h1{font-size:clamp(26px,4vw,36px);font-weight:680;line-height:1.28;margin:28px 0 8px;letter-spacing:-.03em}
+#app h2{font-size:19px;font-weight:620;margin:0 0 12px}
+#app p{margin:8px 0}
+#app small,.info{font-size:14px;color:#4b6376}
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:24px}
+.box{min-width:0;background:white;padding:clamp(16px,2.6vw,30px);border:1px solid var(--line);border-radius:14px}
+#app .entry{border-top:1px solid var(--line);padding:14px 0}
+#app #feedback{padding:12px 14px;color:#124a47;background:#e4f3ef;margin:16px 0;border-radius:8px;font-size:15px;overflow-wrap:anywhere}
+#app #feedback.bad{color:#983512;background:#fff0e6}
+.number{font-size:32px;font-weight:660;font-variant-numeric:tabular-nums;line-height:1.4}
+#app button{cursor:pointer;min-height:42px}
+#app button:disabled{cursor:not-allowed}
+#app .action{font:inherit;background:var(--accent,#215997);color:white;padding:8px 16px;border:0;border-radius:8px}
+#app .action.alt{background:#e9eff5;color:$ink}
+#app .action[aria-pressed=true]{box-shadow:inset 0 -4px #68e4be}
+#app :focus-visible{outline:3px solid #1677c5;outline-offset:2px}
+.plot{height:285px;min-width:0}
+@media(min-width:820px){.layout{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:start}.layout.equal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){#app{padding-top:18px}#app h1{margin-top:20px}.layout{margin-top:16px;gap:12px}}

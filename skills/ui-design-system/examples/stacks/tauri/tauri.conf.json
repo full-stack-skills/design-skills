@@ -1,0 +1,1 @@
+{"productName":"File Desk","version":"0.1.0","identifier":"org.example.design.file-desk","build":{"frontendDist":"../previews/tauri"},"app":{"windows":[{"title":"文件处理 · 本地演示","url":"index.html","width":1040,"height":760,"minWidth":320}]},"bundle":{"active":false}}

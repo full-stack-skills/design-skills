@@ -1,0 +1,6 @@
+interface:
+  display_name: "网页排版检查、修复与复验"
+  short_description: "实测已有网页，排查手机拥挤、遮挡、截断与横向滚动，修复后逐图复验"
+  default_prompt: "使用 $ui-design-system 读取项目 DESIGN.md，按当前技术栈实现页面并截图复验。"
+policy:
+  allow_implicit_invocation: true

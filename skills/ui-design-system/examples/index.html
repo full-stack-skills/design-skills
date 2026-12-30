@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>设计规范速查 · 设计工具箱</title>
+<link rel="stylesheet" href="../assets/tokens.css">
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; font: var(--body); background: var(--canvas); color: var(--ink) }
+  main { max-width: var(--page-max); margin-inline: auto; width: calc(100% - 2 * var(--page-edge)); padding-block: var(--space-8) var(--space-12) }
+  h1, h2, p { margin: 0; overflow-wrap: anywhere }
+  h1 { font: var(--title); margin-block: var(--space-8) var(--space-2) }
+  h2 { font: var(--heading) }
+  p { color: var(--muted) }
+  svg { flex: none; width: var(--icon); height: var(--icon); stroke: currentColor; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round }
+  header, label, nav, a, .mark, .tools { display: flex; align-items: center; gap: var(--space-2) }
+  header { color: var(--accent); font: var(--meta); font-weight: 650; border-bottom: 1px solid var(--line); padding-bottom: var(--space-4) }
+  header svg { width: var(--space-6); height: var(--space-6) }
+  .tools { margin-block: var(--space-8) var(--space-4); flex-wrap: wrap; justify-content: space-between; gap: var(--space-3) }
+  label { width: 100%; padding-inline: var(--space-3); min-height: var(--control); background: var(--surface); color: var(--muted); border: 1px solid var(--control-line); border-radius: var(--radius-control) }
+  input { min-width: 0; flex: 1; padding: 0; font: inherit; color: var(--ink); border: none; background: transparent }
+  input::placeholder { color: var(--muted) }
+  input:focus { outline: none }
+  label:focus-within, :is(button,a):focus-visible { outline: var(--focus-width) solid var(--focus); outline-offset: 2px }
+  nav { flex-wrap: wrap; gap: var(--space-1) }
+  button, a { cursor: pointer; min-height: var(--hit-target); border-radius: var(--button-corner); font: var(--meta); color: var(--accent) }
+  button { background: transparent; border: 0; padding-inline: var(--button-inset); color: var(--muted) }
+  button:hover { background: var(--tint) }
+  button[aria-pressed=true], #reset { color: var(--button-text); font-weight: 600; background: var(--button-fill) }
+  #status { font: var(--meta); margin-bottom: var(--space-3) }
+  section { display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); gap: var(--gutter) }
+  article, aside { padding: var(--panel-padding); border-radius: var(--radius-panel); background: var(--surface); border: 1px solid var(--line) }
+  article { display: flex; flex-direction: column; gap: var(--space-2); padding-bottom: var(--space-3) }
+  .mark { justify-content: space-between; font: var(--meta); color: var(--muted); margin-bottom: var(--space-2) }
+  .mark svg { width: var(--space-12); height: var(--space-12); stroke-width: 2; stroke: var(--accent); background: var(--tint); border-radius: var(--radius-control) }
+  a { align-self: start; margin-top: auto; font-weight: 600; text-decoration: none }
+  a:hover { text-decoration: underline }
+  a::after { content: "↗"; font: var(--body) }
+  aside { text-align: center; padding-block: var(--space-12) }
+  aside p { margin-block: var(--space-2) var(--space-5) }
+  [hidden] { display: none }
+  @media (min-width: 1024px) { label { width: 40% } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7 12 2 22 7 12 12Z" fill="currentColor"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></svg>
+    设计工具箱
+  </header>
+  <h1>设计规范速查</h1>
+  <p>按场景查找布局要点和官方原文。</p>
+  <div class="tools">
+    <label>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input type="search" placeholder="搜索名称、场景或关键词" aria-label="搜索规范">
+    </label>
+    <nav aria-label="筛选场景">
+      <button aria-pressed="true">全部</button>
+      <button aria-pressed="false">移动应用</button>
+      <button aria-pressed="false">企业后台</button>
+      <button aria-pressed="false">办公协作</button>
+    </nav>
+  </div>
+  <p id="status" role="status">共 6 套规范</p>
+  <section aria-label="设计规范">
+    <article>
+      <div class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="8" width="20" height="32" rx="5"/><path d="M21 12h6m-6 24h6M18 18h12m-12 4h8"/></svg>移动应用</div>
+      <h2>Apple HIG</h2>
+      <p>按阅读顺序设定层级。用安全区和对齐线，适配横屏、分屏与动态字号。</p>
+      <a href="https://developer.apple.com/design/human-interface-guidelines/layout" aria-label="查看 Apple HIG 官方规范">查看官方规范</a>
+    </article>
+    <article>
+      <div class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="4"/><path d="M20 12v24m-8-17h4m-4 5h4m-4 5h4"/><circle cx="30" cy="24" r="5"/></svg>移动应用</div>
+      <h2>Material Design 3</h2>
+      <p>按可用窗口宽度切换布局。让列表和详情在单窗与双窗之间保留选中项。</p>
+      <a href="https://m3.material.io/foundations/layout/breakpoints/overview" aria-label="查看 Material Design 3 官方规范">查看官方规范</a>
+    </article>
+    <article>
+      <div class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 10h30M9 17h30M9 24h30M9 31h30M9 38h30M20 10v28"/></svg>企业后台</div>
+      <h2>IBM Carbon</h2>
+      <p>用间距令牌区分表格行、筛选工具和数据分区。13 档间距覆盖 2 至 160px。</p>
+      <a href="https://www.carbondesignsystem.com/building-blocks/foundations/spacing/overview" aria-label="查看 IBM Carbon 官方规范">查看官方规范</a>
+    </article>
+    <article>
+      <div class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 10h30v9H9zm0 14h12v14H9zm17 0h13v14H26z"/></svg>企业后台</div>
+      <h2>Ant Design</h2>
+      <p>在 24 栏栅格上排列筛选项和表单。按主题断点调整跨度，窄屏改为单列。</p>
+      <a href="https://ant.design/components/grid/" aria-label="查看 Ant Design 官方规范">查看官方规范</a>
+    </article>
+    <article>
+      <div class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 10v28m30-28v28M14 16h20m-17-3-3 3 3 3m14-6 3 3-3 3M15 25h18v9H15z"/></svg>办公协作</div>
+      <h2>Microsoft Fluent 2</h2>
+      <p>以 4px 为间距基准。拉近相关操作，用较大留白区分工具栏与工作区。</p>
+      <a href="https://fluent2.microsoft.design/layout" aria-label="查看 Microsoft Fluent 2 官方规范">查看官方规范</a>
+    </article>
+    <article>
+      <div class="mark"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="10" width="8" height="22" rx="2"/><rect x="20" y="10" width="8" height="15" rx="2"/><rect x="31" y="10" width="8" height="28" rx="2"/></svg>办公协作</div>
+      <h2>Atlassian Design System</h2>
+      <p>以 8px 为基础单位。在看板、详情与弹窗中复用相同的间距令牌。</p>
+      <a href="https://atlassian.design/foundations/spacing/" aria-label="查看 Atlassian 官方规范">查看官方规范</a>
+    </article>
+  </section>
+  <aside hidden>
+    <h2>没有匹配的规范</h2>
+    <p>换个关键词，或清空搜索并查看全部场景。</p>
+    <button id="reset">清空搜索</button>
+  </aside>
+</main>
+<script>
+  const input = document.querySelector('input');
+  const buttons = [...document.querySelectorAll('nav button')];
+  const items = [...document.querySelectorAll('article')];
+  function refresh(active) {
+    buttons.forEach(button => button.setAttribute('aria-pressed', button === active));
+    const term = input.value.trim().toLowerCase();
+    let count = 0;
+    for (const item of items) {
+      const scene = item.querySelector('.mark').textContent.trim();
+      item.hidden = (active !== buttons[0] && scene !== active.textContent)
+        || !item.textContent.toLowerCase().includes(term);
+      if (!item.hidden) count++;
+    }
+    document.querySelector('#status').textContent = '共 ' + count + ' 套规范';
+    document.querySelector('aside').hidden = count > 0;
+  }
+  input.addEventListener('input', () => refresh(buttons.find(b => b.getAttribute('aria-pressed') === 'true')));
+  buttons.forEach(button => button.addEventListener('click', () => refresh(button)));
+  document.querySelector('#reset').addEventListener('click', () => {
+    input.value = '';
+    refresh(buttons[0]);
+    input.focus();
+  });
+</script>
+</body>
+</html>

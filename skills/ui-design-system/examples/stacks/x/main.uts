@@ -1,0 +1,15 @@
+import App from './App.uvue'
+import { createSSRApp } from 'vue'
+// #ifdef WEB
+import uViewPro from 'uview-pro'
+import { Tag } from 'vant'
+import 'vant/es/tag/style'
+// #endif
+export function createApp() {
+  const app = createSSRApp(App)
+  // #ifdef WEB
+  app.use(uViewPro)
+  app.component('van-tag',Tag)
+  // #endif
+  return {app}
+}

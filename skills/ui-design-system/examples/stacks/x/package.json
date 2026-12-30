@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "uview-pro": "0.6.25",
+    "vant": "4.10.2"
+  }
+}

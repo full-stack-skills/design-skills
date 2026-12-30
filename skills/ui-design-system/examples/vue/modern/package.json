@@ -1,0 +1,1 @@
+{"name":"vue3-design-examples","private":true,"dependencies":{"vue":"3.5.22","ant-design-vue":"4.2.6","element-plus":"2.14.10","vant":"4.10.2"},"devDependencies":{"esbuild":"0.25.12"}}

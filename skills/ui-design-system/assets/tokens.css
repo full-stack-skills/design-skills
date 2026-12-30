@@ -1,0 +1,75 @@
+/* 原生 Web 工具页示例。保留浏览器的根字号和用户缩放。 */
+:root {
+  --font: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --title: 650 clamp(2rem, 4vw, 2.5rem)/clamp(2.5rem, calc(4vw + .5rem), 3rem) var(--font);
+  --heading: 600 1.25rem/1.75rem var(--font);
+  --body: 400 1rem/1.5rem var(--font);
+  --meta: 400 .875rem/1.25rem var(--font);
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --radius-control: .5rem;
+  --radius-panel: .75rem;
+  --control: 2.75rem;
+  --icon: 1.25rem;
+  --canvas: #f6f8f7;
+  --surface: #fff;
+  --ink: #172e2b;
+  --muted: #506562;
+  --line: #d6e1dd;
+  --control-line: #859994;
+  --accent: #006453;
+  --tint: #e0f2e9;
+  --focus: #165fcc;
+  --page-max: 1120px;
+  --page-edge: var(--space-4);
+  --gutter: var(--space-4);
+  --panel-padding: var(--space-5);
+  --columns: 1;
+}
+@media (min-width: 640px) {
+  :root {
+    --page-edge: var(--space-6);
+    --columns: 2;
+  }
+}
+@media (min-width: 1024px) {
+  :root {
+    --page-edge: var(--space-8);
+    --gutter: var(--space-6);
+    --panel-padding: var(--space-6);
+    --columns: 3;
+  }
+}
+
+/* 仅供缺少主题的原生页面按需采用。系统角色引用上面的基础值，组件可以局部覆盖。 */
+:root {
+  --on-accent: var(--surface);
+  --danger: #9f252a;
+  --on-danger: #fff;
+  --success: #126442;
+  --error-surface: #fff1ef;
+  --space-inline: var(--space-2);
+  --space-field: var(--space-4);
+  --space-section: var(--space-8);
+  --hit-target: 2.75rem;
+  --stroke: 1px;
+  --focus-width: 2px;
+  --shadow-dialog: 0 12px 36px #13243824;
+  --layer-popup: 10;
+  --motion-fast: 140ms;
+  --motion-ease: ease-out;
+  --button-fill: var(--accent);
+  --button-text: var(--on-accent);
+  --button-corner: var(--radius-control);
+  --button-inset: var(--space-3);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --motion-fast: 0ms; }
+}

@@ -24,7 +24,7 @@ English | [简体中文](./README.zh-CN.md)
 
 **Design Tools Skills** is a curated collection of Agent Skills for AI coding agents, part of the [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) ecosystem maintained by [PartMe.AI](https://github.com/partme-ai).
 
-This package currently registers **19 skills**. Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
+This package currently registers **20 skills**. Each skill is a self-contained `SKILL.md` file that AI agents load on-demand.
 
 ## 📦 Install
 
@@ -38,7 +38,7 @@ Or install specific skills:
 npx skills add full-stack-skills/design-skills --skill <skill-name>
 ```
 
-## 🎯 Skills (19)
+## 🎯 Skills (20)
 
 | Skill | Description |
 |-------|-------------|
@@ -54,6 +54,7 @@ npx skills add full-stack-skills/design-skills --skill <skill-name>
 | `ui-design-review` | Audit cross-artifact design consistency, distinguish mechanical and judgment checks, and block promotion when evidence or authority is unresolved. |
 | `ui-design-harness` | Execute resumable, evidence-backed design SOPs across specialist skills, tools, approvals, corrections, reconciliation, and promotion gates. |
 | `ui-design-theme` | Apply reusable artifact themes. |
+| [ui-design-system](skills/ui-design-system/SKILL.md) | Follow the installed framework and theme, maintain DESIGN.md and tokens, and verify responsive layouts. Includes [five offline examples](skills/ui-design-system/examples/business.html) and [five Vue and uni-app workflows](skills/ui-design-system/examples/vue/index.html). [13 stack-specific examples and verification](skills/ui-design-system/examples/stacks/BUILD.md) · [Automated local review and recheck](skills/ui-design-system/references/visual-verification.md#自动复核与复验) · [Natural language entry](skills/ui-design-system/references/visual-verification.md#自然语言入口) · [Automatic preview and repair](skills/ui-design-system/references/visual-verification.md#自动发现与预览) · [Direct host verification](skills/ui-design-system/references/visual-verification.md#无项目路由的宿主直测) · [Optional responsive review entry](skills/ui-design-system/references/visual-verification.md#只加技能入口不接入用户或项目指令) |
 | `remotion` | Create programmatic videos with Remotion. |
 | `ui-design-visual` | Create high-fidelity HTML design prototypes. |
 | [ui-design-use](skills/ui-design-use/SKILL.md) | Route frontend design work to source-managed specialists; plugins distribute pinned snapshots. |

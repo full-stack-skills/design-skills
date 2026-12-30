@@ -1,0 +1,10 @@
+{
+  "name":"青屿驿站",
+  "appid":"__UNI__DEMO516",
+  "versionName":"1.0.0",
+  "versionCode":"100",
+  "vueVersion":"2",
+  "uniStatistics":{"enable":false},
+  "transformPx":false,
+  "h5":{"template":"shell.html","router":{"mode":"hash","base":"./"},"title":"青屿驿站 · 取件核销"}
+}

@@ -1,0 +1,8 @@
+:root{--bg:#fff9f1;--primary:#ae431f;--ink:#382416;--muted:#725649;--line:#e9d9c4;--shape:80% 0 80% 0}
+main{max-width:900px;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+svg{width:100%;display:block;border-radius:18px}
+h1{margin-top:18px}
+.qty{margin:20px 0;padding:16px 0;border-block:1px solid var(--line)}
+#total{font-size:24px}
+.panel h2{margin-bottom:6px}
+@media(min-width:760px){.columns{grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:55px}}

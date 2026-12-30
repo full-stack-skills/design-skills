@@ -1,0 +1,17 @@
+[package]
+name = "file-desk"
+version = "0.1.0"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = "2"
+cc = "1"
+
+[features]
+verify = []
+
+[dependencies]
+tauri = { version = "2", features = ["custom-protocol"] }
+
+[profile.dev]
+debug = 0
