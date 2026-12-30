@@ -23,3 +23,21 @@ jobs:
         run: python3 -m unittest discover -s skills/ui-design-spec/scripts -p 'test_*.py'
       - name: Check complete functional design example
         run: python3 skills/ui-design-spec/scripts/validate_functional_design.py evals/fixtures/ui-design-spec/agent-browser/docs/functional-design
+
+  visual-verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Prepare Playwright and check the runner's Chrome
+        run: |
+          python3 -m pip install playwright==1.58.0
+          google-chrome --version
+      - name: Verify slide screenshots and redacted diagnostics
+        working-directory: tests
+        env:
+          VISUAL_TEST_CHANNEL: chrome
+        run: python3 -m unittest -v test_visual_verify

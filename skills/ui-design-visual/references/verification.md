@@ -21,14 +21,16 @@ open -a "Google Chrome" "/path/to/your/design.html"
 HTML文件里最常见的问题是JS报错导致白屏。用Playwright跑一遍：
 
 ```bash
-python ~/.claude/skills/ui-design-visual/scripts/verify.py path/to/design.html
+python3 /mnt/skills/user/ui-design-visual/scripts/verify.py path/to/design.html
 ```
 
 这个脚本会：
 1. 用headless chromium打开HTML
-2. 截图保存到项目目录
+2. 默认将截图保存到 HTML 所在目录下的 `screenshots/`
 3. 抓取控制台错误
 4. 报告status
+
+先将示例里的挂载路径换成当前宿主的实际技能目录。只加载已获准、来源可信且使用演示数据的 HTML。浏览器会执行其中的脚本和资源请求。先检查外链与数据范围，禁止用真实用户记录或访问令牌制作截图。诊断只输出问题类型与视口。如需原文，在授权的本机浏览器开发者工具里核查并脱敏。页面脚本异常使检查失败，普通警告仍需另行复核。
 
 详见`scripts/verify.py`。
 
@@ -37,15 +39,30 @@ python ~/.claude/skills/ui-design-visual/scripts/verify.py path/to/design.html
 如果是响应式设计，抓多个viewport：
 
 ```bash
-python verify.py design.html --viewports 1920x1080,1440x900,768x1024,375x667
+python3 /mnt/skills/user/ui-design-visual/scripts/verify.py design.html --viewports 1920x1080,1440x900,768x1024,375x667
 ```
+
+已安装 Chrome 或 Edge 时可分别指定 `--channel chrome` 或 `--channel msedge`。不指定时沿用 Playwright 的 Chromium。缺少运行条件时列出缺项，未经授权不安装。
+
+```bash
+python3 /mnt/skills/user/ui-design-visual/scripts/verify.py deck.html --viewports 390x884,768x1024,1280x1024 --slides 2 --channel chrome
+```
+
+三种视口、两页应保留六张截图，如 `deck-390x884-slide-01.png`。脚本以 2 倍像素密度截图，390×884 的视口对应 780×1768 的图片。单视口仍输出 `deck-slide-01.png`。核对两页内容确实切换，避免将重复画面当作翻页成功。
 
 ### 4. 交互检查
 
-Tweaks、动画、按钮切换——默认的静态截图看不到。**建议让用户自己开浏览器点一遍**，或者用Playwright录屏：
+静态截图无法验证开关、动画和按钮切换。在可信的演示页面实际操作并检查结果。若环境支持录屏且已获授权，可在现有 Python Playwright 会话内为新上下文指定录制目录。
 
 ```python
-page.video.record('interaction.mp4')
+context = browser.new_context(record_video_dir="recordings/")
+try:
+    page = context.new_page()
+    page.goto(file_url)
+    page.keyboard.press("ArrowRight")
+    page.wait_for_timeout(500)
+finally:
+    context.close()  # 关闭上下文后写完录像
 ```
 
 ### 5. 幻灯片逐页检查
@@ -53,26 +70,20 @@ page.video.record('interaction.mp4')
 Deck类HTML，一张张截：
 
 ```bash
-python verify.py deck.html --slides 10  # 截前10张
+python3 /mnt/skills/user/ui-design-visual/scripts/verify.py deck.html --slides 10  # 截前10张
 ```
 
 生成 `deck-slide-01.png`、`deck-slide-02.png`... 方便快速浏览。
 
 ## Playwright Setup
 
-首次使用需要：
+先核对运行 `verify.py` 的 Python 环境能否导入 Playwright。Node.js 版本无法提供 Python 模块。仅在已获安装授权且依赖缺失时，在项目虚拟环境按需执行。
 
 ```bash
-# 如果还没装
-npm install -g playwright
-npx playwright install chromium
-
-# 或者Python版
-pip install playwright
-playwright install chromium
+python3 -m pip install playwright
+# 已指定可用的 Chrome 或 Edge 时可省略浏览器下载
+python3 -m playwright install chromium
 ```
-
-如果用户已经全局安装 Playwright，直接用即可。
 
 ## 截图最佳实践
 
@@ -118,15 +129,15 @@ open screenshot.png
 
 用户会在自己的 Preview/Figma/VSCode/浏览器 里看。
 
-### 上传图床分享链接
+### 协作分享
 
-如果需要给远程协作者看（比如 Slack/飞书/微信），让用户用自己的图床工具或 MCP 上传截图，拿到一个永久链接，可以粘贴到任何地方。
+默认保留本地截图。仅在用户明确授权外发后，核对接收人和访问范围，脱敏后通过指定渠道分享。
 
 ## 验证出错时
 
 ### 页面白屏
 
-控制台一定有错。先检查：
+先排查控制台报错、资源加载失败和渲染条件。常见原因如下。
 
 1. React+Babel script tag的integrity hash对不对（见`react-setup.md`）
 2. 是不是`const styles = {...}`命名冲突
@@ -167,17 +178,17 @@ open screenshot.png
 
 ```bash
 # 基础：打开+截图+抓错
-python verify.py design.html
+python3 /mnt/skills/user/ui-design-visual/scripts/verify.py design.html
 
 # 多viewport
-python verify.py design.html --viewports 1920x1080,375x667
+python3 /mnt/skills/user/ui-design-visual/scripts/verify.py design.html --viewports 1920x1080,375x667
 
 # 多slide
-python verify.py deck.html --slides 10
+python3 /mnt/skills/user/ui-design-visual/scripts/verify.py deck.html --slides 10
 
 # 输出到指定目录
-python verify.py design.html --output ./screenshots/
+python3 /mnt/skills/user/ui-design-visual/scripts/verify.py design.html --output ./screenshots/
 
 # headless=false，打开真实浏览器给你看
-python verify.py design.html --show
+python3 /mnt/skills/user/ui-design-visual/scripts/verify.py design.html --show
 ```

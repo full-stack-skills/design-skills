@@ -5,7 +5,7 @@ verify.py — Playwright封装，用于验证claude-design产出的HTML
 Usage:
     python verify.py path/to/design.html                    # 基础：打开+截图+抓控制台错误
     python verify.py design.html --viewports 1920x1080,375x667  # 多viewport
-    python verify.py deck.html --slides 10                  # 幻灯片逐页截（前10张）
+    python verify.py deck.html --slides 10 --channel chrome # 用本机 Chrome 逐页截取前 10 张
     python verify.py design.html --output ./screenshots/   # 输出目录
     python verify.py design.html --show                    # 非headless，打开真实浏览器
 
@@ -16,8 +16,6 @@ Usage:
 
 import argparse
 import sys
-import os
-import time
 from pathlib import Path
 
 
@@ -26,7 +24,7 @@ def parse_viewport(s):
     return {'width': int(w), 'height': int(h)}
 
 
-def verify_html(html_path, viewports=None, slides=0, output_dir=None, show=False, wait=2000):
+def verify_html(html_path, viewports=None, slides=0, output_dir=None, show=False, wait=2000, channel=None):
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
@@ -54,14 +52,18 @@ def verify_html(html_path, viewports=None, slides=0, output_dir=None, show=False
     page_errors = []
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(headless=not show)
+        browser = p.chromium.launch(headless=not show, channel=channel)
 
         for viewport in viewports:
             context = browser.new_context(viewport=viewport, device_scale_factor=2)
             page = context.new_page()
 
-            page.on("console", lambda msg: console_errors.append(f"[{msg.type}] {msg.text}") if msg.type in ("error", "warning") else None)
-            page.on("pageerror", lambda err: page_errors.append(str(err)))
+            size = f"{viewport['width']}x{viewport['height']}"
+            suffix = f"-{size}" if len(viewports) > 1 else ""
+            # 网页消息可能含用户数据或带签名的资源地址，只保留类型和视口。
+            page.on("console", lambda msg, label=size: console_errors.append(f"{label} [{msg.type}]")
+                    if msg.type in ("error", "warning") else None)
+            page.on("pageerror", lambda err, label=size: page_errors.append(f"{label} JavaScript 异常"))
 
             print(f"\n→ 打开 {file_url} @ {viewport['width']}x{viewport['height']}")
             page.goto(file_url, wait_until='networkidle')
@@ -69,7 +71,7 @@ def verify_html(html_path, viewports=None, slides=0, output_dir=None, show=False
 
             if slides > 0:
                 for i in range(slides):
-                    screenshot_path = output_dir / f"{stem}-slide-{str(i + 1).zfill(2)}.png"
+                    screenshot_path = output_dir / f"{stem}{suffix}-slide-{i + 1:02d}.png"
                     page.screenshot(path=str(screenshot_path), full_page=False)
                     print(f"  ✓ slide {i+1} → {screenshot_path.name}")
 
@@ -77,7 +79,6 @@ def verify_html(html_path, viewports=None, slides=0, output_dir=None, show=False
                         page.keyboard.press('ArrowRight')
                         page.wait_for_timeout(500)
             else:
-                suffix = f"-{viewport['width']}x{viewport['height']}" if len(viewports) > 1 else ""
                 screenshot_path = output_dir / f"{stem}{suffix}.png"
                 page.screenshot(path=str(screenshot_path), full_page=False)
                 print(f"  ✓ 截图 → {screenshot_path.name}")
@@ -97,6 +98,8 @@ def verify_html(html_path, viewports=None, slides=0, output_dir=None, show=False
     print("\n" + "=" * 50)
     print("验证报告")
     print("=" * 50)
+    if page_errors or console_errors:
+        print("网页诊断原文已省略。请在获准使用的本地浏览器中复现并检查开发者工具。")
 
     if page_errors:
         print(f"\n❌ Page Errors ({len(page_errors)}):")
@@ -133,6 +136,8 @@ def main():
                         help="输出目录（默认HTML所在目录的screenshots/）")
     parser.add_argument("--show", action="store_true",
                         help="非headless，打开真实浏览器窗口")
+    parser.add_argument("--channel", choices=("chrome", "msedge"),
+                        help="使用已安装的 Chrome 或 Edge，默认使用 Playwright 自带的 Chromium")
     parser.add_argument("--wait", type=int, default=2000,
                         help="打开页面后等待的毫秒数（默认2000）")
 
@@ -147,6 +152,7 @@ def main():
         output_dir=args.output,
         show=args.show,
         wait=args.wait,
+        channel=args.channel,
     )
 
 
